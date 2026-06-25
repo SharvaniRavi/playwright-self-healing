@@ -1,0 +1,34 @@
+name: verso regression-testsuite 
+
+on:
+  push:
+    branches:
+      - selfhealiong-test
+  schedule:
+    - cron: '00 22 * * *'
+  workflow_dispatch:
+
+jobs:
+  hyperExecute-verso:
+    name: hyperExecute_verso-regression-testsuite
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      COMMIT_INFO_MESSAGE: ${{ github.event.head_commit.message }}
+      CI: true
+      HYPEREXECUTE_USER: ${{ secrets.LT_USERNAME }}
+      HYPEREXECUTE_KEY: ${{ secrets.LT_PASSWORD }}
+      UAT_URL: ${{ secrets.UAT_URL }}
+      NODE_ENV: test
+    steps:
+       - name: Checkout
+         uses: actions/checkout@v4
+
+       - name: Download HyperExecute binary
+         run: |
+          curl -O https://downloads.lambdatest.com/hyperexecute/linux/hyperexecute
+          chmod u+x hyperexecute
+
+       - name: Run HyperExecute
+         run: |
+           ./hyperexecute --user "$HYPEREXECUTE_USER" --key "$HYPEREXECUTE_KEY" --config hyperExecute.yml --no-track

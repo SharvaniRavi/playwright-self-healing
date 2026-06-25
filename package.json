@@ -1,0 +1,18 @@
+{
+  "name": "mobilebrowserautomation",
+  "version": "1.60.0",
+  "main": "index.js",
+  "scripts": {
+    "dashboard": "npm --prefix automation-dashboard start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.3",
+    "dotenv": "^17.3.1",
+    "otplib": "^12.0.1"
+  }
+}

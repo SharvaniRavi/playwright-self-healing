@@ -1,0 +1,458 @@
+name: Vogue US Staging Gallery Normal Scroll Tests
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  run-vogue-us-staging-gallery-normal-scroll:
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PLAYWRIGHT_WORKERS: 2
+      REPEAT_EACH: 5
+
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include:
+          - name: vogue-us-staging-android-pixel
+            project: 'Mobile Chrome - Pixel 7'
+
+          - name: vogue-us-staging-android-galaxy
+            project: 'Mobile Chrome - Galaxy S24'
+
+          - name: vogue-us-staging-ios-ipad
+            project: 'Mobile Safari - iPad Gen 11'
+
+          - name: vogue-us-staging-ios-iphone15
+            project: 'Mobile Safari - iPhone 15 Pro Max'
+
+          - name: vogue-us-staging-ios-iphonese
+            project: 'Mobile Safari - iPhone SE'
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps
+
+      - name: Validate login secrets
+        shell: bash
+        env:
+          BRAND_LOGIN_EMAIL: ${{ secrets.BRAND_LOGIN_EMAIL }}
+          BRAND_LOGIN_PASSWORD: ${{ secrets.BRAND_LOGIN_PASSWORD }}
+        run: |
+          if [ -z "$BRAND_LOGIN_EMAIL" ] || [ -z "$BRAND_LOGIN_PASSWORD" ]; then
+            echo "Missing GitHub secrets: BRAND_LOGIN_EMAIL and/or BRAND_LOGIN_PASSWORD."
+            echo "Add them in GitHub repository settings: Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Print Vogue US Staging Playwright tests
+        run: |
+          npx playwright test --config=playwright.gallery-ci.config.js tests/vogue/galleryNormalScrollTesting.spec.js \
+            --grep "Vogue US Staging @staging" \
+            --list
+
+      - name: Run ${{ matrix.name }}
+        shell: bash
+        env:
+          BRAND_LOGIN_EMAIL: ${{ secrets.BRAND_LOGIN_EMAIL }}
+          BRAND_LOGIN_PASSWORD: ${{ secrets.BRAND_LOGIN_PASSWORD }}
+          PROJECT_NAME: ${{ matrix.project }}
+          RESULT_JSON: repeat-results/${{ matrix.name }}/results.json
+          SUMMARY_JSON: repeat-summaries/${{ matrix.name }}.json
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          mkdir -p "blob-reports/${{ matrix.name }}"
+          mkdir -p "repeat-results/${{ matrix.name }}"
+          mkdir -p "repeat-summaries"
+
+          set +e
+          PLAYWRIGHT_BLOB_OUTPUT_DIR="blob-reports/${{ matrix.name }}" \
+          PLAYWRIGHT_JSON_OUTPUT_FILE="$RESULT_JSON" \
+          npx playwright test --config=playwright.gallery-ci.config.js tests/vogue/galleryNormalScrollTesting.spec.js \
+            --grep "Vogue US Staging @staging" \
+            --project "${{ matrix.project }}" \
+            --reporter=blob,json \
+            --repeat-each="$REPEAT_EACH" \
+            --retries=0
+          test_exit_code=$?
+
+          TEST_EXIT_CODE="$test_exit_code" node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const { pathToFileURL } = require('url');
+
+          (async () => {
+
+          const resultPath = process.env.RESULT_JSON;
+          const summaryPath = process.env.SUMMARY_JSON;
+          const repeatEach = Number(process.env.REPEAT_EACH || 5);
+
+          function collectTests(suite, titles = [], tests = []) {
+            const nextTitles = suite.title ? [...titles, suite.title] : titles;
+
+            for (const spec of suite.specs || []) {
+              for (const test of spec.tests || []) {
+                tests.push({
+                  ...test,
+                  displayTitle: [...nextTitles, spec.title].filter(Boolean).join(' > '),
+                });
+              }
+            }
+
+            for (const childSuite of suite.suites || []) {
+              collectTests(childSuite, nextTitles, tests);
+            }
+
+            return tests;
+          }
+
+          function getAttachmentText(attachment) {
+            if (!attachment) {
+              return '';
+            }
+
+            if (typeof attachment.body === 'string') {
+              const direct = attachment.body.trim();
+
+              if (direct.startsWith('http')) {
+                return direct;
+              }
+
+              try {
+                const decoded = Buffer.from(attachment.body, 'base64').toString('utf8').trim();
+                return decoded || direct;
+              } catch {
+                return direct;
+              }
+            }
+
+            if (attachment.path && fs.existsSync(attachment.path)) {
+              return fs.readFileSync(attachment.path, 'utf8').trim();
+            }
+
+            return '';
+          }
+
+          const getVogueUsStagingUrls = async () => {
+            const { Brand_US } = await import(pathToFileURL(path.resolve('utils/scrollTestUrls.js')).href);
+
+            return Brand_US
+              .filter((brand) => brand.name === 'Vogue US Staging' && brand.region === 'staging')
+              .flatMap((brand) =>
+                (brand.urls || []).map(({ name, path: urlPath }) => ({
+                  name,
+                  url: new URL(urlPath, brand.origin).toString(),
+                }))
+              );
+          };
+
+          const knownUrls = await getVogueUsStagingUrls();
+          const urlByTestName = new Map(knownUrls.map(({ name, url }) => [name, url]));
+          const nameByUrl = new Map(knownUrls.map(({ name, url }) => [url, name]));
+
+          function getUrlFromTest(test, attachmentUrl) {
+            if (attachmentUrl) {
+              return attachmentUrl;
+            }
+
+            const [, testName] = test.displayTitle.split('capture reload/navigation while scrolling: ');
+            return urlByTestName.get(testName?.trim()) || '';
+          }
+
+          const summary = {
+            project: process.env.PROJECT_NAME,
+            runUrl: process.env.RUN_URL,
+            exitCode: Number(process.env.TEST_EXIT_CODE || 0),
+            tests: [],
+          };
+
+          if (fs.existsSync(resultPath)) {
+            const report = JSON.parse(fs.readFileSync(resultPath, 'utf8'));
+            const tests = (report.suites || []).flatMap((suite) => collectTests(suite));
+            const resultsByUrl = new Map();
+
+            for (const test of tests) {
+              const completedAttempts = (test.results || []).filter((result) => result.status !== 'skipped');
+              const resolvedUrlAttachment = completedAttempts
+                .flatMap((result) => result.attachments || [])
+                .find((attachment) => attachment.name === 'resolved-article-url');
+              const attachmentUrl = getAttachmentText(resolvedUrlAttachment);
+              const url = getUrlFromTest(test, attachmentUrl) || 'URL not captured';
+              const existing = resultsByUrl.get(url) || {
+                name: nameByUrl.get(url) || test.displayTitle,
+                passed: 0,
+                total: 0,
+                url,
+              };
+
+              existing.passed += completedAttempts.filter((result) => result.status === 'passed').length;
+              existing.total += completedAttempts.length || 1;
+              resultsByUrl.set(url, existing);
+            }
+
+            summary.tests = [...resultsByUrl.values()].map((test) => ({
+              ...test,
+              total: test.total || repeatEach,
+            }));
+          }
+
+          fs.mkdirSync(path.dirname(summaryPath), { recursive: true });
+          fs.writeFileSync(summaryPath, `${JSON.stringify(summary, null, 2)}\n`);
+          for (const test of summary.tests) {
+            console.log(`Playwright repeated test result: ${test.passed}/${test.total} passed`);
+          }
+          })().catch((error) => {
+            console.error(error);
+            process.exit(1);
+          });
+          NODE
+
+          exit "$test_exit_code"
+
+      - name: Upload blob report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: blob-report-${{ matrix.name }}
+          path: blob-reports/${{ matrix.name }}
+          retention-days: 7
+
+      - name: Upload repeat summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: repeat-summary-${{ matrix.name }}
+          path: repeat-summaries/${{ matrix.name }}.json
+          retention-days: 14
+
+  merge-report-and-notify:
+    name: Merge Report and Notify Slack
+    runs-on: ubuntu-latest
+    needs: run-vogue-us-staging-gallery-normal-scroll
+    if: always()
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Download blob reports
+        uses: actions/download-artifact@v4
+        with:
+          pattern: blob-report-*
+          path: downloaded-blob-reports
+          merge-multiple: true
+
+      - name: Download repeat summaries
+        uses: actions/download-artifact@v4
+        with:
+          pattern: repeat-summary-*
+          path: downloaded-repeat-summaries
+          merge-multiple: true
+
+      - name: Merge Playwright HTML report
+        shell: bash
+        run: |
+          npx playwright merge-reports --reporter=html downloaded-blob-reports
+
+      - name: Upload Playwright HTML report
+        id: upload-playwright-report
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-vogue-us-staging-gallery-normal-scroll-report
+          path: playwright-report/
+          retention-days: 14
+
+      - name: Create Slack message
+        id: slack-message
+        shell: bash
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          REPORT_URL: ${{ steps.upload-playwright-report.outputs.artifact-url }}
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const { pathToFileURL } = require('url');
+
+          (async () => {
+
+          const summariesDir = 'downloaded-repeat-summaries';
+
+          function walk(dir) {
+            if (!fs.existsSync(dir)) {
+              return [];
+            }
+
+            return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+              const entryPath = path.join(dir, entry.name);
+              return entry.isDirectory() ? walk(entryPath) : [entryPath];
+            });
+          }
+
+          const summaries = walk(summariesDir)
+            .filter((file) => file.endsWith('.json'))
+            .map((file) => JSON.parse(fs.readFileSync(file, 'utf8')))
+            .sort((a, b) => a.project.localeCompare(b.project));
+
+          const runUrl = process.env.RUN_URL;
+          const reportUrl = process.env.REPORT_URL || runUrl;
+          const preferredProjectOrder = [
+            'Mobile Safari - iPhone 15 Pro Max',
+            'Mobile Safari - iPad Gen 11',
+            'Mobile Chrome - Galaxy S24',
+            'Mobile Chrome - Pixel 7',
+            'Mobile Safari - iPhone SE',
+          ];
+          const projectLabels = {
+            'Mobile Safari - iPhone 15 Pro Max': 'iPhone 15 PM',
+            'Mobile Safari - iPad Gen 11': 'iPad Gen 11',
+            'Mobile Chrome - Galaxy S24': 'Galaxy S24',
+            'Mobile Chrome - Pixel 7': 'Pixel 7',
+            'Mobile Safari - iPhone SE': 'iPhone SE',
+          };
+          const getVogueUsStagingUrlLabels = async () => {
+            const { Brand_US } = await import(pathToFileURL(path.resolve('utils/scrollTestUrls.js')).href);
+            const vogueUsStaging = Brand_US.find(
+              (brand) => brand.name === 'Vogue US Staging' && brand.region === 'staging'
+            );
+
+            return new Map((vogueUsStaging?.urls || []).map(({ name, path: urlPath }) => [
+              new URL(urlPath, vogueUsStaging.origin).toString(),
+              name,
+            ]));
+          };
+          const knownLabels = await getVogueUsStagingUrlLabels();
+          const getUrlLabel = (url) => {
+            if (knownLabels.has(url)) {
+              return knownLabels.get(url);
+            }
+
+            try {
+              const pathname = new URL(url).pathname;
+              const slug = pathname.split('/').filter(Boolean).at(-1) || url;
+              return slug
+                .replace(/-/g, ' ')
+                .replace(/\b\w/g, (char) => char.toUpperCase());
+            } catch {
+              return url;
+            }
+          };
+          const pad = (value, width) => String(value).slice(0, width).padEnd(width, ' ');
+          const expectedUrls = [...knownLabels.keys()];
+          const resultsByUrl = new Map(expectedUrls.map((url) => [url, []]));
+
+          for (const summary of summaries) {
+            const tests = summary.tests?.length
+              ? summary.tests
+              : expectedUrls.map((url) => ({ passed: 0, total: 5, url }));
+
+            for (const test of tests) {
+              const url = test.url;
+
+              if (!url || url === 'URL not captured') {
+                continue;
+              }
+
+              const results = resultsByUrl.get(url) || [];
+              results.push({
+                project: summary.project,
+                passed: test.passed,
+                total: test.total,
+              });
+              resultsByUrl.set(url, results);
+            }
+          }
+
+          const headers = ['Tested URL', ...preferredProjectOrder.map((project) => projectLabels[project])];
+          const widths = [32, 15, 13, 11, 9, 10];
+          const tableLines = [
+            headers.map((header, index) => pad(header, widths[index])).join('  '),
+            widths.map((width) => '-'.repeat(width)).join('  '),
+          ];
+          const urlLinks = [];
+
+          for (const [url, results] of resultsByUrl.entries()) {
+            const resultsByProject = new Map(results.map((result) => [result.project, result]));
+            const row = [pad(getUrlLabel(url), widths[0])];
+
+            for (let index = 0; index < preferredProjectOrder.length; index += 1) {
+              const project = preferredProjectOrder[index];
+              const result = resultsByProject.get(project);
+              const passed = result ? Number(result.passed) : 0;
+              const total = result ? Number(result.total) : 5;
+              const statusIcon = passed === total && total > 0 ? '✅' : '❌';
+
+              row.push(pad(`${statusIcon} ${passed}/${total}`, widths[index + 1]));
+            }
+
+            tableLines.push(row.join('  '));
+            urlLinks.push(`<${url}|${getUrlLabel(url)}>`);
+          }
+
+          const text = resultsByUrl.size
+            ? [
+                'Playwright repeated test results - Vogue US Staging',
+                `\`\`\`\n${tableLines.join('\n')}\n\`\`\``,
+                `Tested URLs: ${urlLinks.join(' | ')}`,
+                `Failed recordings/report: <${reportUrl}|Open Playwright report artifact>`,
+                `Run: ${runUrl}`,
+              ].join('\n')
+            : [
+                'Playwright repeated test result: 0/5 passed',
+                'Project: unknown',
+                'URL tested: URL not captured',
+                `Failed recordings/report: ${reportUrl}`,
+                `Run: ${runUrl}`,
+              ].join('\n');
+
+          fs.writeFileSync('slack-payload.json', `${JSON.stringify({ text }, null, 2)}\n`);
+          })().catch((error) => {
+            console.error(error);
+            process.exit(1);
+          });
+          NODE
+
+      - name: Send Slack notification
+        if: always()
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          if [ -z "$SLACK_WEBHOOK_URL" ]; then
+            echo "SLACK_WEBHOOK_URL secret is not set. Skipping Slack notification."
+            exit 0
+          fi
+
+          curl -X POST \
+            -H "Content-type: application/json" \
+            --data @slack-payload.json \
+            "$SLACK_WEBHOOK_URL"

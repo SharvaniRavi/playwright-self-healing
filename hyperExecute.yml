@@ -1,0 +1,35 @@
+autosplit: true
+cacheDirectories:
+    - node_modules
+cacheKey: '{{ checksum "package.json" }}'
+concurrency: 5
+globalTimeout: 150
+env:
+  PLAYWRIGHT_CACHE_FOLDER: playwrightCache
+  HYPEREXECUTE_USER: ${USERNAME}
+  HYPEREXECUTE_KEY: ${PASSWORD}
+  CI: true
+jobLabel:
+    - verso Playwright Regression Tests
+matrix:
+    browser:
+        - chrome
+    os:
+        - mac
+maxRetries: 2
+parallelism: 10
+pre:
+  - npm ci
+  - npx playwright install --with-deps
+  - echo "Environment prepared for HyperExecute"
+report: true
+retryOnFailure: true
+runson: ${matrix.os}
+testDiscovery:
+  mode: remote
+  type: raw
+  command: find tests/vogue -type f -name "vogueHomePageValidation.spec.js"
+testRunnerCommand: npx playwright test $test --project=chromium
+testSuiteStep: 15
+testSuiteTimeout: 150
+version: 0.1

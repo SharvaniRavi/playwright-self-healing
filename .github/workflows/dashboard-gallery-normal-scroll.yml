@@ -1,0 +1,456 @@
+name: Dashboard Gallery Normal Scroll Tests
+run-name: ${{ inputs.run_label || 'Dashboard run' }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_config:
+        description: Dashboard run config JSON
+        required: true
+        type: string
+      run_label:
+        description: Dashboard run label
+        required: false
+        type: string
+
+jobs:
+  prepare-dashboard-run:
+    name: Prepare Dashboard Run
+    runs-on: ubuntu-latest
+    outputs:
+      devices: ${{ steps.matrix.outputs.devices }}
+
+    steps:
+      - name: Build device matrix
+        id: matrix
+        env:
+          RUN_CONFIG: ${{ inputs.run_config }}
+        run: |
+          node <<'NODE' >> "$GITHUB_OUTPUT"
+          const config = JSON.parse(process.env.RUN_CONFIG);
+          const devices = config.devices || [];
+
+          if (!devices.length) {
+            throw new Error('Dashboard run config did not include any devices.');
+          }
+
+          const matrix = devices.map((device) => {
+            const deviceName = device.deviceName || device.name;
+            const projectName = device.projectName || deviceName;
+            const artifactName = projectName
+              .toLowerCase()
+              .replace(/[^a-z0-9]+/g, '-')
+              .replace(/^-|-$/g, '');
+
+            return {
+              deviceName,
+              projectName,
+              artifactName,
+            };
+          });
+
+          console.log(`devices=${JSON.stringify(matrix)}`);
+          NODE
+
+  run-dashboard-gallery-normal-scroll:
+    name: ${{ matrix.device.projectName }}
+    needs: prepare-dashboard-run
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        device: ${{ fromJSON(needs.prepare-dashboard-run.outputs.devices) }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps
+
+      - name: Validate login secrets
+        shell: bash
+        env:
+          BRAND_LOGIN_EMAIL: ${{ secrets.BRAND_LOGIN_EMAIL }}
+          BRAND_LOGIN_PASSWORD: ${{ secrets.BRAND_LOGIN_PASSWORD }}
+        run: |
+          if [ -z "$BRAND_LOGIN_EMAIL" ] || [ -z "$BRAND_LOGIN_PASSWORD" ]; then
+            echo "Missing GitHub secrets: BRAND_LOGIN_EMAIL and/or BRAND_LOGIN_PASSWORD."
+            echo "Add them in GitHub repository settings: Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Write dashboard run config
+        env:
+          RUN_CONFIG: ${{ inputs.run_config }}
+          DEVICE_NAME: ${{ matrix.device.deviceName }}
+          PROJECT_NAME: ${{ matrix.device.projectName }}
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+
+          const config = JSON.parse(process.env.RUN_CONFIG);
+          const configPath = 'automation-dashboard/data/ci-run-config.json';
+          const selectedDevice = {
+            deviceName: process.env.DEVICE_NAME,
+            projectName: process.env.PROJECT_NAME,
+          };
+
+          config.devices = [selectedDevice];
+          fs.mkdirSync(path.dirname(configPath), { recursive: true });
+          fs.writeFileSync(configPath, `${JSON.stringify(config, null, 2)}\n`);
+
+          const envLines = [
+            `SCROLL_TEST_CONFIG_PATH=${configPath}`,
+            `SCROLL_TEST_DEVICES=${JSON.stringify(config.devices)}`,
+            `PLAYWRIGHT_WORKERS=${Number(config.workers) || 2}`,
+          ];
+
+          fs.appendFileSync(process.env.GITHUB_ENV, `${envLines.join('\n')}\n`);
+          console.log('Brand:', [config.brand, config.market, config.environment].filter(Boolean).join(' '));
+          console.log('URLs:', config.brands?.[0]?.urls?.length || 0);
+          console.log('Device:', selectedDevice.projectName);
+          NODE
+
+      - name: Validate dashboard-selected scope
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import { scrollTestBrands } from './utils/scrollTestUrls.js';
+
+          const config = JSON.parse(fs.readFileSync(process.env.SCROLL_TEST_CONFIG_PATH, 'utf8'));
+          const expectedBrands = config.brands || [];
+          const expectedUrls = expectedBrands.reduce((total, brand) => total + (brand.urls || []).length, 0);
+          const actualUrls = scrollTestBrands.reduce((total, brand) => total + (brand.urls || []).length, 0);
+          const devices = config.devices || [];
+
+          console.log('Dashboard selected URLs:', expectedUrls);
+          console.log('Runtime URLs loaded by test:', actualUrls);
+          console.log('Dashboard selected devices in this job:', devices.length);
+          console.log('Expected Playwright test count in this job:', expectedUrls * devices.length);
+
+          if (actualUrls !== expectedUrls) {
+            throw new Error('CI is not using the dashboard URL selection. Make sure utils/scrollTestUrls.js runtime config support is merged into this branch.');
+          }
+          NODE
+
+      - name: List selected Playwright tests
+        run: |
+          npx playwright test --config=playwright.gallery-ci.config.js tests/vogue/galleryNormalScrollTesting.spec.js \
+            --project "${{ matrix.device.projectName }}" \
+            --list
+
+      - name: Run ${{ matrix.device.projectName }}
+        env:
+          BRAND_LOGIN_EMAIL: ${{ secrets.BRAND_LOGIN_EMAIL }}
+          BRAND_LOGIN_PASSWORD: ${{ secrets.BRAND_LOGIN_PASSWORD }}
+          PLAYWRIGHT_BLOB_OUTPUT_DIR: blob-reports/${{ matrix.device.artifactName }}
+          PLAYWRIGHT_JSON_OUTPUT_FILE: dashboard-results/${{ matrix.device.artifactName }}/results.json
+        run: |
+          mkdir -p "blob-reports/${{ matrix.device.artifactName }}"
+          mkdir -p "dashboard-results/${{ matrix.device.artifactName }}"
+          npx playwright test --config=playwright.gallery-ci.config.js tests/vogue/galleryNormalScrollTesting.spec.js \
+            --project "${{ matrix.device.projectName }}" \
+            --reporter=blob,json
+
+      - name: Upload blob report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: blob-report-${{ matrix.device.artifactName }}
+          path: blob-reports/${{ matrix.device.artifactName }}
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Upload dashboard JSON result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dashboard-results-${{ matrix.device.artifactName }}
+          path: dashboard-results/${{ matrix.device.artifactName }}/results.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+  merge-report-and-notify:
+    name: Merge Report and Notify Slack
+    needs:
+      - prepare-dashboard-run
+      - run-dashboard-gallery-normal-scroll
+    if: always()
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Download blob reports
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: blob-report-*
+          path: downloaded-blob-reports
+          merge-multiple: true
+
+      - name: Download dashboard JSON results
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: dashboard-results-*
+          path: downloaded-dashboard-results
+          merge-multiple: false
+
+      - name: Merge Playwright HTML report
+        shell: bash
+        run: |
+          if [ -d downloaded-blob-reports ] && find downloaded-blob-reports -type f | grep -q .; then
+            npx playwright merge-reports --reporter=html downloaded-blob-reports
+          else
+            mkdir -p playwright-report
+            cat > playwright-report/index.html <<'HTML'
+          <!doctype html>
+          <html>
+            <body>
+              <h1>No Playwright blob reports were uploaded</h1>
+              <p>Device jobs may have failed before Playwright could create report artifacts. Check the workflow logs for details.</p>
+            </body>
+          </html>
+          HTML
+          fi
+
+      - name: Upload Playwright HTML report
+        id: upload-playwright-report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dashboard-playwright-report
+          path: playwright-report/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Create Slack message
+        if: always()
+        env:
+          RUN_CONFIG: ${{ inputs.run_config }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          REPORT_URL: ${{ steps.upload-playwright-report.outputs.artifact-url }}
+          TEST_RESULT: ${{ needs.run-dashboard-gallery-normal-scroll.result }}
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+
+          const config = JSON.parse(process.env.RUN_CONFIG);
+
+          const resultsDir = 'downloaded-dashboard-results';
+          const runUrl = process.env.RUN_URL;
+          const reportUrl = process.env.REPORT_URL || runUrl;
+          const brand = [config.brand, config.market, config.environment].filter(Boolean).join(' ');
+          const selectedDevices = (config.devices || []).map((device) => ({
+            name: device.projectName || device.deviceName,
+            label: getDeviceLabel(device.deviceName || device.projectName),
+          }));
+          const expectedUrls = (config.brands || []).flatMap((brandConfig) =>
+            (brandConfig.urls || []).map((item) => ({
+              name: item.name || item.path || item.url,
+              url: new URL(item.path || item.url, brandConfig.origin).toString(),
+            }))
+          );
+
+          function walk(dir) {
+            if (!fs.existsSync(dir)) {
+              return [];
+            }
+
+            return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+              const entryPath = path.join(dir, entry.name);
+              return entry.isDirectory() ? walk(entryPath) : [entryPath];
+            });
+          }
+
+          function getDeviceLabel(deviceName = '') {
+            return deviceName
+              .replace(/^Mobile (Chrome|Safari) - /, '')
+              .replace('iPhone 15 Pro Max', 'iPhone 15 PM')
+              .replace('iPad (gen 11)', 'iPad Gen 11');
+          }
+
+          function collectTests(suite, titles = [], tests = []) {
+            const nextTitles = suite.title ? [...titles, suite.title] : titles;
+
+            for (const spec of suite.specs || []) {
+              for (const test of spec.tests || []) {
+                tests.push({
+                  ...test,
+                  displayTitle: [...nextTitles, spec.title].filter(Boolean).join(' > '),
+                });
+              }
+            }
+
+            for (const childSuite of suite.suites || []) {
+              collectTests(childSuite, nextTitles, tests);
+            }
+
+            return tests;
+          }
+
+          function getAttachmentText(attachment) {
+            if (!attachment) {
+              return '';
+            }
+
+            if (typeof attachment.body === 'string') {
+              const direct = attachment.body.trim();
+
+              if (direct.startsWith('http')) {
+                return direct;
+              }
+
+              try {
+                const decoded = Buffer.from(attachment.body, 'base64').toString('utf8').trim();
+                return decoded || direct;
+              } catch {
+                return direct;
+              }
+            }
+
+            if (attachment.path && fs.existsSync(attachment.path)) {
+              return fs.readFileSync(attachment.path, 'utf8').trim();
+            }
+
+            return '';
+          }
+
+          function getUrlFromTest(test) {
+            const completedAttempts = (test.results || []).filter((result) => result.status !== 'skipped');
+            const resolvedUrlAttachment = completedAttempts
+              .flatMap((result) => result.attachments || [])
+              .find((attachment) => attachment.name === 'resolved-article-url');
+            const attachmentUrl = getAttachmentText(resolvedUrlAttachment);
+
+            if (attachmentUrl) {
+              return attachmentUrl;
+            }
+
+            const [, testName] = test.displayTitle.split('capture reload/navigation while scrolling: ');
+            const expected = expectedUrls.find((item) => item.name === testName?.trim());
+            return expected?.url || 'URL not captured';
+          }
+
+          function getUrlLabel(url) {
+            const expected = expectedUrls.find((item) => item.url === url);
+
+            if (expected) {
+              return expected.name;
+            }
+
+            try {
+              const pathname = new URL(url).pathname;
+              const slug = pathname.split('/').filter(Boolean).at(-1) || url;
+              return slug.replace(/-/g, ' ').replace(/\b\w/g, (char) => char.toUpperCase());
+            } catch {
+              return url;
+            }
+          }
+
+          const pad = (value, width) => String(value).slice(0, width).padEnd(width, ' ');
+          const resultsByUrl = new Map(expectedUrls.map(({ url }) => [url, []]));
+          const resultFiles = walk(resultsDir).filter((file) => file.endsWith('.json'));
+
+          for (const resultFile of resultFiles) {
+            const report = JSON.parse(fs.readFileSync(resultFile, 'utf8'));
+            const tests = (report.suites || []).flatMap((suite) => collectTests(suite));
+
+            for (const test of tests) {
+              const project = test.projectName || 'Unknown device';
+              const url = getUrlFromTest(test);
+              const completedAttempts = (test.results || []).filter((result) => result.status !== 'skipped');
+              const total = completedAttempts.length || 1;
+              const passed = completedAttempts.filter((result) => result.status === 'passed').length;
+              const results = resultsByUrl.get(url) || [];
+
+              results.push({ project, passed, total });
+              resultsByUrl.set(url, results);
+            }
+          }
+
+          const headers = ['Tested URL', ...selectedDevices.map((device) => device.label)];
+          const widths = [38, ...selectedDevices.map((device) => Math.max(10, Math.min(15, device.label.length + 4)))];
+          const tableLines = [
+            headers.map((header, index) => pad(header, widths[index])).join('  '),
+            widths.map((width) => '-'.repeat(width)).join('  '),
+          ];
+          const urlLinks = [];
+
+          for (const [url, results] of resultsByUrl.entries()) {
+            const resultsByProject = new Map(results.map((result) => [result.project, result]));
+            const row = [pad(getUrlLabel(url), widths[0])];
+
+            for (let index = 0; index < selectedDevices.length; index += 1) {
+              const device = selectedDevices[index];
+              const result = resultsByProject.get(device.name);
+              const passed = result ? Number(result.passed) : 0;
+              const total = result ? Number(result.total) : 1;
+              const statusIcon = passed === total && total > 0 ? '✅' : '❌';
+
+              row.push(pad(`${statusIcon} ${passed}/${total}`, widths[index + 1]));
+            }
+
+            tableLines.push(row.join('  '));
+            urlLinks.push(`<${url}|${getUrlLabel(url)}>`);
+          }
+
+          const text = resultsByUrl.size
+            ? [
+                `Playwright dashboard test results - ${brand}`,
+                `\`\`\`\n${tableLines.join('\n')}\n\`\`\``,
+                `Tested URLs: ${urlLinks.join(' | ')}`,
+                `Failed recordings/report: <${reportUrl}|Open Playwright report artifact>`,
+                `Run: ${runUrl}`,
+              ].join('\n')
+            : [
+                `Playwright dashboard test results - ${brand}`,
+                `Status: ${process.env.TEST_RESULT}`,
+                'No selected URL results were captured.',
+                `Failed recordings/report: <${reportUrl}|Open Playwright report artifact>`,
+                `Run: ${runUrl}`,
+              ].join('\n');
+
+          fs.writeFileSync('slack-payload.json', `${JSON.stringify({ text }, null, 2)}\n`);
+          NODE
+
+      - name: Send Slack notification
+        if: always()
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          if [ -z "$SLACK_WEBHOOK_URL" ]; then
+            echo "SLACK_WEBHOOK_URL secret is not set. Skipping Slack notification."
+            exit 0
+          fi
+
+          curl -X POST \
+            -H "Content-type: application/json" \
+            --data @slack-payload.json \
+            "$SLACK_WEBHOOK_URL"

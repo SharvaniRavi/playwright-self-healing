@@ -1,0 +1,180 @@
+version: "0.1"
+user: sharvani_patil
+key: '********'
+matrix: {browser: [chrome], os: [mac]}
+testSuites: []
+pre: [npm ci, npx playwright install --with-deps, echo "Environment prepared for HyperExecute"]
+preDirectives:
+    commands: [npm ci, npx playwright install --with-deps, echo "Environment prepared for HyperExecute"]
+    maxRetries: 0
+    shell: ""
+    workingDirectory: ""
+postDirectives:
+    commands: []
+    shell: ""
+    workingDirectory: ""
+env:
+    CI: "true"
+    HYPEREXECUTE_KEY: ${PASSWORD}
+    HYPEREXECUTE_USER: ${USERNAME}
+    PLAYWRIGHT_CACHE_FOLDER: playwrightCache
+jobLabel:
+    - verso Playwright Regression Tests
+runson: ${matrix.os}
+autosplit: true
+concurrency: 5
+testDiscovery:
+    command: find tests/vogue -type f -name "vogueHomePageValidation.spec.js"
+    macCommand: find tests/vogue -type f -name "vogueHomePageValidation.spec.js"
+    mode: remote
+    type: raw
+testRunnerCommand: npx playwright test $test --project=chromium
+globalTimeout: 150
+tunnelOpts:
+    testsPerTunnel: 10
+testSuiteTimeout: 150
+testSuiteStep: 15
+cacheDirectories:
+    - node_modules
+cacheKey: '{{ checksum "package.json" }}'
+retryOnFailure: true
+maxRetries: 2
+jobID: c4b94fe0-27b1-443c-ab53-d51944d04d3a
+parallelism: 10
+macParallelism: 10
+macTestRunnerCommand: npx playwright test $test --project=chromium
+codeDirectory: verso-playwright-mobile-automation
+report: true
+framework:
+    name: ""
+    flags: []
+    discoveryFlags: []
+    discoveryMode: ""
+    discoveryType: ""
+    runnerFlags: []
+    workingDirectory: ""
+    isTestNGXMLSuite: false
+    defaultReports: false
+    args:
+        appPath: ""
+        testSuitePath: ""
+        xcTestPlanPath: ""
+        shards:
+            mappings: []
+        filters:
+            attributes: []
+        devices: []
+        deviceSelectionStrategy: ""
+        appId: ""
+        testSuiteAppId: ""
+        xcTestPlanId: ""
+        skipXMLOnRun: false
+        skipInstall: false
+        disableReleaseDevice: false
+        platformName: ""
+        isRealMobile: null
+        avoidAppLaunch: false
+        queueTimeout: 0
+        uninstallPreviousBuild: false
+        language: ""
+        locale: ""
+        preservedDevice: false
+        fixedIP: ""
+        minorOsVersion: false
+        playwrightRD: false
+        mobileDC: null
+        skipUninstallPreviousBuild: false
+        isVirtualDevice: false
+        mitmProxy: false
+        localhost: false
+        networkHar: false
+        artifacts: false
+        otherApps: []
+        customData: {}
+        smartUI: null
+        darkMode: false
+        testRemarks: false
+        autoGrantPermissions: false
+        networkLogsOptions:
+            captureContent: false
+            excludeHosts: []
+            includeHosts: []
+        enableResultBundle: false
+        enableBluetooth: false
+    additional_args: null
+    licenseKey: ""
+    userdefinediscovery: false
+    toscaArgs: null
+    version: ""
+    downloadURL: ""
+    baseCommand: ""
+cypress: false
+betaFeature:
+    setPartiallyCompletedAsCompleted: false
+testType: playwright
+triggerSource: CLI
+combineTasksInMatrixMode: false
+captureScreenRecordingForScenarios: false
+maxRetriesPreSteps: 0
+triggerMode: false
+sourcePayload:
+    verifySSL: true
+collectLocalGitData: true
+dynamicAllocation: false
+appium: null
+platformConfig: null
+differentialUpload:
+    enabled: false
+    ttlHours: null
+    forcedDisabled: false
+project:
+    id: 01JYZQNQVRET2N1PHDFY633GJP
+    name: LambdaTest Default Project
+    type: custom
+meta: {}
+alwaysRunPostSteps: false
+errorCategorizedOnFailureOnly: false
+testDiscoveryResultV3: []
+storageType: ""
+localHTTPProxy: ""
+regionConfig:
+    vm: []
+    storage:
+        region: ""
+        enabled: false
+        name: ""
+        platform: azure
+waitForArtefactsUpload: false
+unzipPayload: false
+projectpath: ""
+accessibilityJob: false
+globalPre:
+    mode: ""
+    commands: []
+    maxRetries: 0
+    shell: ""
+    workingDirectory: ""
+    completed: false
+    runson: ""
+    yamlPath: null
+    type: ""
+    location: ""
+globalPost:
+    mode: ""
+    commands: []
+    shell: ""
+    workingDirectory: ""
+    completed: false
+    runson: ""
+    downloadArtifacts: false
+    email:
+        to: []
+        metaInfo: []
+        linkValidity: 0
+        templatePath: ""
+    disableEmail: false
+slackChannel: ""
+whiteLabelProductTag: ""
+sprofilePath: ""
+ltOptions: {}
+onpremEnv: ""

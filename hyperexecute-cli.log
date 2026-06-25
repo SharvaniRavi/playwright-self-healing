@@ -1,0 +1,1079 @@
+{"level":"debug","time":"2026-06-16T12:15:42.448+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T12:15:43.131+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T12:15:43.131+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7JVBVP5D644VJANEQ2ATG4 \n"}
+{"level":"debug","time":"2026-06-16T12:15:46.420+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T12:15:46.422+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T12:15:46.423+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T12:15:46.423+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T12:15:46.425+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T12:15:46.425+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T12:15:46.425+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T12:15:48.703+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T12:15:48.705+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T12:15:48.705+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T12:15:48.705+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"warn","time":"2026-06-16T12:15:49.578+0530","caller":"yamlconfigmanager/setup.go:1204","msg":"Please ensure the value of testSuiteTimeout is set within 150 min. Overriding the specified value to 150 min."}
+{"level":"warn","time":"2026-06-16T12:15:49.578+0530","caller":"yamlconfigmanager/setup.go:1213","msg":"Please ensure the value of globalTimeout is set within 150 min. Overriding the specified value to 150 min."}
+{"level":"debug","time":"2026-06-16T12:15:49.578+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T12:15:49.578+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T12:15:49.579+0530","caller":"models/HypertestYamlConfig.go:773","msg":"Mode:    \u001b[36mhybrid\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:15:49.580+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m Mac - 10  Default - 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:15:49.580+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:15:49.580+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:15:49.580+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:15:49.580+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T12:15:49.580+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:15:49.580+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T12:15:49.580+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T12:15:49.581+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T12:15:53.388+0530","caller":"core/lifecycle.go:536","msg":"Job ID: d7731ab9-1919-4291-b54f-011a09df0433"}
+{"level":"debug","time":"2026-06-16T12:15:53.389+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID d7731ab9-1919-4291-b54f-011a09df0433 from CLI"}
+{"level":"debug","time":"2026-06-16T12:15:53.389+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID d7731ab9-1919-4291-b54f-011a09df0433"}
+{"level":"debug","time":"2026-06-16T12:15:53.388+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T12:15:53.390+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T12:15:53.390+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T12:15:53.390+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T12:15:53.493+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T12:15:53.493+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-d7731ab9-1919-4291-b54f-011a09df0433.zip\n"}
+{"level":"debug","time":"2026-06-16T12:15:53.494+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-d7731ab9-1919-4291-b54f-011a09df0433.zip"}
+{"level":"debug","time":"2026-06-16T12:15:53.494+0530","caller":"utils/azcopy.go:133","msg":"Downloading dependency binary ..................."}
+{"level":"debug","time":"2026-06-16T12:15:53.649+0530","caller":"storage/azure.go:60","msg":"Payload size: 688 B, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T12:15:56.991+0530","caller":"utils/azcopy.go:90","msg":"Downloading dependency to upload files"}
+{"level":"debug","time":"2026-06-16T12:15:58.320+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"info","time":"2026-06-16T12:16:04.042+0530","caller":"utils/azcopy.go:108","msg":"\u001b[91m\u001b[32m✔\u001b[0m Dependency binary downloaded successfully\u001b[0m"}
+{"level":"debug","time":"2026-06-16T12:16:04.042+0530","caller":"utils/azcopy.go:184","msg":"returning from fallback"}
+{"level":"debug","time":"2026-06-16T12:16:12.099+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0028\nTotal time taken to upload(min) :0.1333\n, stderr: "}
+{"level":"info","time":"2026-06-16T12:16:12.099+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 18.453831333s"}
+{"level":"debug","time":"2026-06-16T12:16:16.086+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.7863\r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 17.8241\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                 \nTotal time taken to upload(min) :0.2\n, stderr: "}
+{"level":"info","time":"2026-06-16T12:16:16.086+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-d7731ab9-1919-4291-b54f-011a09df0433.zip upload completed in 22.592802333s"}
+{"level":"debug","time":"2026-06-16T12:16:16.086+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T12:16:16.087+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T12:16:16.088+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T12:16:16.092+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.31 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T12:16:18.138+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0172\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T12:16:18.138+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.04988225s"}
+{"level":"debug","time":"2026-06-16T12:16:18.140+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-d7731ab9-1919-4291-b54f-011a09df0433.zip\n"}
+{"level":"debug","time":"2026-06-16T12:16:18.147+0530","caller":"storage/azure.go:60","msg":"Payload size: 785 B, source path mask-d7731ab9-1919-4291-b54f-011a09df0433.yaml"}
+{"level":"debug","time":"2026-06-16T12:16:20.195+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0031\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T12:16:20.195+0530","caller":"storage/azure.go:123","msg":"File: mask-d7731ab9-1919-4291-b54f-011a09df0433.yaml upload completed in 2.052778292s"}
+{"level":"debug","time":"2026-06-16T12:16:21.721+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T12:16:21.721+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T12:16:21.721+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"info","time":"2026-06-16T12:16:21.721+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-06-16T12:16:21.721+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T12:16:21.721+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=d7731ab9-1919-4291-b54f-011a09df0433\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T12:16:21.723+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T12:16:21.723+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T12:16:21.723+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T12:16:21.723+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T12:28:14.642+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T12:28:15.353+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T12:28:15.353+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7KJDP69RHAGM2K1KFXM8GT \n"}
+{"level":"debug","time":"2026-06-16T12:28:19.370+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T12:28:19.379+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T12:28:19.379+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T12:28:19.379+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T12:28:19.382+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T12:28:19.382+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T12:28:19.382+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T12:28:21.451+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T12:28:21.454+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T12:28:21.454+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T12:28:21.454+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"warn","time":"2026-06-16T12:28:22.334+0530","caller":"yamlconfigmanager/setup.go:1204","msg":"Please ensure the value of testSuiteTimeout is set within 150 min. Overriding the specified value to 150 min."}
+{"level":"warn","time":"2026-06-16T12:28:22.334+0530","caller":"yamlconfigmanager/setup.go:1213","msg":"Please ensure the value of globalTimeout is set within 150 min. Overriding the specified value to 150 min."}
+{"level":"debug","time":"2026-06-16T12:28:22.334+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T12:28:22.334+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T12:28:22.334+0530","caller":"models/HypertestYamlConfig.go:773","msg":"Mode:    \u001b[36mhybrid\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:28:22.334+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m Mac - 10  Default - 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:28:22.334+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:28:22.335+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:28:22.335+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:28:22.335+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T12:28:22.335+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T12:28:22.335+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T12:28:22.335+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T12:28:22.335+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T12:28:25.916+0530","caller":"core/lifecycle.go:536","msg":"Job ID: 60608d2f-ed29-4864-8152-58eeb740c62d"}
+{"level":"debug","time":"2026-06-16T12:28:25.916+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID 60608d2f-ed29-4864-8152-58eeb740c62d from CLI"}
+{"level":"debug","time":"2026-06-16T12:28:25.916+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T12:28:25.916+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T12:28:25.916+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID 60608d2f-ed29-4864-8152-58eeb740c62d"}
+{"level":"debug","time":"2026-06-16T12:28:25.917+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T12:28:25.917+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T12:28:26.026+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T12:28:26.026+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-60608d2f-ed29-4864-8152-58eeb740c62d.zip\n"}
+{"level":"debug","time":"2026-06-16T12:28:26.026+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-60608d2f-ed29-4864-8152-58eeb740c62d.zip"}
+{"level":"debug","time":"2026-06-16T12:28:26.215+0530","caller":"storage/azure.go:60","msg":"Payload size: 1.30 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T12:28:30.175+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T12:28:36.251+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0052\nTotal time taken to upload(min) :0.1667\n, stderr: "}
+{"level":"info","time":"2026-06-16T12:28:36.251+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 10.03829825s"}
+{"level":"debug","time":"2026-06-16T12:28:38.125+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.6204\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 15.9925\nTotal time taken to upload(min) :0.2\n, stderr: "}
+{"level":"info","time":"2026-06-16T12:28:38.125+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-60608d2f-ed29-4864-8152-58eeb740c62d.zip upload completed in 12.098787667s"}
+{"level":"debug","time":"2026-06-16T12:28:38.125+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T12:28:38.125+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T12:28:38.126+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T12:28:38.129+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.31 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T12:28:40.173+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0172\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T12:28:40.173+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.047152917s"}
+{"level":"debug","time":"2026-06-16T12:28:40.197+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-60608d2f-ed29-4864-8152-58eeb740c62d.zip\n"}
+{"level":"debug","time":"2026-06-16T12:28:40.204+0530","caller":"storage/azure.go:60","msg":"Payload size: 785 B, source path mask-60608d2f-ed29-4864-8152-58eeb740c62d.yaml"}
+{"level":"debug","time":"2026-06-16T12:28:42.249+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0031\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-16T12:28:42.249+0530","caller":"storage/azure.go:123","msg":"File: mask-60608d2f-ed29-4864-8152-58eeb740c62d.yaml upload completed in 2.050408292s"}
+{"level":"debug","time":"2026-06-16T12:28:43.323+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T12:28:43.323+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T12:28:43.323+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2026-06-16T12:28:43.323+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-16T12:28:43.324+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T12:28:43.324+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=60608d2f-ed29-4864-8152-58eeb740c62d\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T12:28:43.324+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T12:28:43.324+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T12:28:43.324+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T12:28:43.324+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T15:04:03.255+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T15:04:03.998+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T15:04:03.998+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7WFKNBP9VQPWGJWC7WK0Y2 \n"}
+{"level":"debug","time":"2026-06-16T15:04:07.242+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T15:04:07.248+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T15:04:07.249+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:04:07.249+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:04:07.250+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:04:07.250+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:04:07.251+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:04:09.198+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:04:09.200+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T15:04:09.200+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T15:04:09.200+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"warn","time":"2026-06-16T15:04:10.000+0530","caller":"yamlconfigmanager/setup.go:1204","msg":"Please ensure the value of testSuiteTimeout is set within 150 min. Overriding the specified value to 150 min."}
+{"level":"warn","time":"2026-06-16T15:04:10.000+0530","caller":"yamlconfigmanager/setup.go:1213","msg":"Please ensure the value of globalTimeout is set within 150 min. Overriding the specified value to 150 min."}
+{"level":"debug","time":"2026-06-16T15:04:10.000+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T15:04:10.000+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T15:04:10.000+0530","caller":"models/HypertestYamlConfig.go:773","msg":"Mode:    \u001b[36mhybrid\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:04:10.000+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m Mac - 10  Default - 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:04:10.000+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:04:10.000+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:04:10.000+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:04:10.000+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T15:04:10.000+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:04:10.000+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T15:04:10.000+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:04:10.000+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T15:04:13.393+0530","caller":"core/lifecycle.go:536","msg":"Job ID: e9127573-b5b4-4b1e-af41-87b0db2e1469"}
+{"level":"debug","time":"2026-06-16T15:04:13.393+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID e9127573-b5b4-4b1e-af41-87b0db2e1469 from CLI"}
+{"level":"debug","time":"2026-06-16T15:04:13.393+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T15:04:13.393+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T15:04:13.393+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID e9127573-b5b4-4b1e-af41-87b0db2e1469"}
+{"level":"debug","time":"2026-06-16T15:04:13.394+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T15:04:13.394+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:04:13.503+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T15:04:13.503+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e9127573-b5b4-4b1e-af41-87b0db2e1469.zip\n"}
+{"level":"debug","time":"2026-06-16T15:04:13.504+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e9127573-b5b4-4b1e-af41-87b0db2e1469.zip"}
+{"level":"debug","time":"2026-06-16T15:04:13.681+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T15:04:14.585+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T15:04:15.721+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:04:15.721+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 2.040269708s"}
+{"level":"debug","time":"2026-06-16T15:04:17.606+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 3.1433\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 15.4686\nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:04:17.606+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e9127573-b5b4-4b1e-af41-87b0db2e1469.zip upload completed in 4.102405291s"}
+{"level":"debug","time":"2026-06-16T15:04:17.606+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:04:17.606+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:04:17.607+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:04:17.612+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.39 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:04:19.660+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0176\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:04:19.660+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.052593s"}
+{"level":"debug","time":"2026-06-16T15:04:19.663+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e9127573-b5b4-4b1e-af41-87b0db2e1469.zip\n"}
+{"level":"debug","time":"2026-06-16T15:04:19.672+0530","caller":"storage/azure.go:60","msg":"Payload size: 827 B, source path mask-e9127573-b5b4-4b1e-af41-87b0db2e1469.yaml"}
+{"level":"debug","time":"2026-06-16T15:04:21.719+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0033\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:04:21.720+0530","caller":"storage/azure.go:123","msg":"File: mask-e9127573-b5b4-4b1e-af41-87b0db2e1469.yaml upload completed in 2.052944417s"}
+{"level":"debug","time":"2026-06-16T15:04:23.079+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T15:04:23.079+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T15:04:23.079+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-06-16T15:04:23.079+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T15:04:23.079+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"info","time":"2026-06-16T15:04:23.079+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=e9127573-b5b4-4b1e-af41-87b0db2e1469\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T15:04:23.079+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T15:04:23.079+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T15:04:23.079+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T15:04:23.079+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T15:05:53.114+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T15:05:53.964+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T15:05:53.964+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7WK2FRPB86EBZ9SZMAGVDV \n"}
+{"level":"debug","time":"2026-06-16T15:05:57.384+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T15:05:57.394+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T15:05:57.395+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:05:57.395+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:05:57.398+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:05:57.398+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:05:57.398+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:05:59.429+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:05:59.432+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T15:05:59.432+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T15:05:59.432+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T15:06:00.177+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T15:06:00.177+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T15:06:00.179+0530","caller":"models/HypertestYamlConfig.go:773","msg":"Mode:    \u001b[36mhybrid\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:06:00.179+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m Mac - 10  Default - 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:06:00.179+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:06:00.179+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:06:00.179+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:06:00.179+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T15:06:00.179+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:06:00.180+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T15:06:00.180+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:06:00.180+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T15:06:03.682+0530","caller":"core/lifecycle.go:536","msg":"Job ID: c468ce30-f91b-4c4c-80d2-0899115755f7"}
+{"level":"debug","time":"2026-06-16T15:06:03.682+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID c468ce30-f91b-4c4c-80d2-0899115755f7 from CLI"}
+{"level":"debug","time":"2026-06-16T15:06:03.682+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID c468ce30-f91b-4c4c-80d2-0899115755f7"}
+{"level":"debug","time":"2026-06-16T15:06:03.682+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T15:06:03.682+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T15:06:03.683+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T15:06:03.684+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:06:03.787+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T15:06:03.787+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-c468ce30-f91b-4c4c-80d2-0899115755f7.zip\n"}
+{"level":"debug","time":"2026-06-16T15:06:03.787+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-c468ce30-f91b-4c4c-80d2-0899115755f7.zip"}
+{"level":"debug","time":"2026-06-16T15:06:03.964+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T15:06:04.897+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T15:06:10.003+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                              \nTotal time taken to upload(min) :0.1\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:06:10.003+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 6.043321542s"}
+{"level":"debug","time":"2026-06-16T15:06:11.899+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 18.6048\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                               \nTotal time taken to upload(min) :0.1334\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:06:11.899+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-c468ce30-f91b-4c4c-80d2-0899115755f7.zip upload completed in 8.111979s"}
+{"level":"debug","time":"2026-06-16T15:06:11.899+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:06:11.900+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:06:11.901+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:06:11.905+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.39 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:06:13.971+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0176\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:06:13.971+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.06971725s"}
+{"level":"debug","time":"2026-06-16T15:06:13.973+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-c468ce30-f91b-4c4c-80d2-0899115755f7.zip\n"}
+{"level":"debug","time":"2026-06-16T15:06:13.978+0530","caller":"storage/azure.go:60","msg":"Payload size: 827 B, source path mask-c468ce30-f91b-4c4c-80d2-0899115755f7.yaml"}
+{"level":"debug","time":"2026-06-16T15:06:16.024+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0033\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:06:16.024+0530","caller":"storage/azure.go:123","msg":"File: mask-c468ce30-f91b-4c4c-80d2-0899115755f7.yaml upload completed in 2.049910334s"}
+{"level":"debug","time":"2026-06-16T15:06:17.516+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T15:06:17.516+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T15:06:17.516+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"info","time":"2026-06-16T15:06:17.517+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-06-16T15:06:17.517+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T15:06:17.517+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=c468ce30-f91b-4c4c-80d2-0899115755f7\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T15:06:17.517+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T15:06:17.517+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T15:06:17.517+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T15:06:17.517+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T15:07:49.688+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T15:07:50.516+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T15:07:50.516+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7WPM833X4PXME0NACMQZVJ \n"}
+{"level":"debug","time":"2026-06-16T15:07:54.754+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T15:07:54.764+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T15:07:54.764+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:07:54.768+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:07:54.770+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:07:54.773+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:07:54.773+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:07:56.750+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:07:56.751+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T15:07:56.751+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T15:07:56.751+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T15:07:57.502+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T15:07:57.502+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T15:07:57.503+0530","caller":"models/HypertestYamlConfig.go:773","msg":"Mode:    \u001b[36mhybrid\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:07:57.504+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m Mac - 10  Default - 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:07:57.504+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:07:57.504+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:07:57.504+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:07:57.504+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T15:07:57.504+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:07:57.504+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T15:07:57.504+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:07:57.505+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T15:08:01.095+0530","caller":"core/lifecycle.go:536","msg":"Job ID: e8e6bcee-3796-426d-acd7-9c8488a79f44"}
+{"level":"debug","time":"2026-06-16T15:08:01.095+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID e8e6bcee-3796-426d-acd7-9c8488a79f44 from CLI"}
+{"level":"debug","time":"2026-06-16T15:08:01.095+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID e8e6bcee-3796-426d-acd7-9c8488a79f44"}
+{"level":"debug","time":"2026-06-16T15:08:01.095+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T15:08:01.095+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T15:08:01.095+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T15:08:01.095+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:08:01.193+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T15:08:01.193+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e8e6bcee-3796-426d-acd7-9c8488a79f44.zip\n"}
+{"level":"debug","time":"2026-06-16T15:08:01.194+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e8e6bcee-3796-426d-acd7-9c8488a79f44.zip"}
+{"level":"debug","time":"2026-06-16T15:08:01.381+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T15:08:02.310+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T15:08:03.414+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:08:03.414+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 2.036525834s"}
+{"level":"debug","time":"2026-06-16T15:08:05.335+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 3.1432\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 15.4688\nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:08:05.335+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e8e6bcee-3796-426d-acd7-9c8488a79f44.zip upload completed in 4.141383208s"}
+{"level":"debug","time":"2026-06-16T15:08:05.335+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:08:05.336+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:08:05.336+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:08:05.340+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.32 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:08:07.389+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0173\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:08:07.389+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.052426208s"}
+{"level":"debug","time":"2026-06-16T15:08:07.391+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e8e6bcee-3796-426d-acd7-9c8488a79f44.zip\n"}
+{"level":"debug","time":"2026-06-16T15:08:07.397+0530","caller":"storage/azure.go:60","msg":"Payload size: 791 B, source path mask-e8e6bcee-3796-426d-acd7-9c8488a79f44.yaml"}
+{"level":"debug","time":"2026-06-16T15:08:09.456+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0032\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:08:09.456+0530","caller":"storage/azure.go:123","msg":"File: mask-e8e6bcee-3796-426d-acd7-9c8488a79f44.yaml upload completed in 2.062898542s"}
+{"level":"debug","time":"2026-06-16T15:08:10.763+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T15:08:10.763+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T15:08:10.763+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2026-06-16T15:08:10.763+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-16T15:08:10.763+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T15:08:10.763+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=e8e6bcee-3796-426d-acd7-9c8488a79f44\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T15:08:10.764+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T15:08:10.764+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T15:08:10.764+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T15:08:10.764+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T15:10:21.170+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T15:10:22.090+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T15:10:22.090+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7WV50Y3FHD2R0JYBWAE53B \n"}
+{"level":"debug","time":"2026-06-16T15:10:25.576+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T15:10:25.587+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T15:10:25.588+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:10:25.589+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:10:25.591+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:10:25.592+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:10:25.592+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:10:27.685+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:10:27.688+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T15:10:27.688+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T15:10:27.688+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T15:10:28.644+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T15:10:28.645+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T15:10:28.646+0530","caller":"models/HypertestYamlConfig.go:773","msg":"Mode:    \u001b[36mhybrid\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:10:28.646+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m Mac - 10  Default - 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:10:28.646+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:10:28.646+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:10:28.647+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:10:28.647+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T15:10:28.647+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:10:28.647+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T15:10:28.647+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:10:28.648+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T15:10:32.091+0530","caller":"core/lifecycle.go:536","msg":"Job ID: fb24642d-f53e-496f-b08a-3708a8b3a5bf"}
+{"level":"debug","time":"2026-06-16T15:10:32.091+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID fb24642d-f53e-496f-b08a-3708a8b3a5bf from CLI"}
+{"level":"debug","time":"2026-06-16T15:10:32.091+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID fb24642d-f53e-496f-b08a-3708a8b3a5bf"}
+{"level":"debug","time":"2026-06-16T15:10:32.091+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T15:10:32.092+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T15:10:32.092+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T15:10:32.092+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:10:32.215+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T15:10:32.215+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-fb24642d-f53e-496f-b08a-3708a8b3a5bf.zip\n"}
+{"level":"debug","time":"2026-06-16T15:10:32.216+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-fb24642d-f53e-496f-b08a-3708a8b3a5bf.zip"}
+{"level":"debug","time":"2026-06-16T15:10:32.422+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T15:10:33.318+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T15:10:34.458+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:10:34.458+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 2.039825209s"}
+{"level":"debug","time":"2026-06-16T15:10:36.335+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 1.5722\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 17.0412\nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:10:36.335+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-fb24642d-f53e-496f-b08a-3708a8b3a5bf.zip upload completed in 4.120202459s"}
+{"level":"debug","time":"2026-06-16T15:10:36.336+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:10:36.336+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:10:36.337+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:10:36.340+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.33 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:10:38.385+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0173\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:10:38.386+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.048782792s"}
+{"level":"debug","time":"2026-06-16T15:10:38.389+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-fb24642d-f53e-496f-b08a-3708a8b3a5bf.zip\n"}
+{"level":"debug","time":"2026-06-16T15:10:38.394+0530","caller":"storage/azure.go:60","msg":"Payload size: 797 B, source path mask-fb24642d-f53e-496f-b08a-3708a8b3a5bf.yaml"}
+{"level":"debug","time":"2026-06-16T15:10:40.455+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0032\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:10:40.455+0530","caller":"storage/azure.go:123","msg":"File: mask-fb24642d-f53e-496f-b08a-3708a8b3a5bf.yaml upload completed in 2.0640415s"}
+{"level":"debug","time":"2026-06-16T15:10:41.662+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"info","time":"2026-06-16T15:10:41.663+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-06-16T15:10:41.663+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T15:10:41.663+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-16T15:10:41.663+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T15:10:41.663+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=fb24642d-f53e-496f-b08a-3708a8b3a5bf\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T15:10:41.664+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T15:10:41.664+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T15:10:41.664+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T15:10:41.665+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T15:13:32.205+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T15:13:33.071+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T15:13:33.072+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7X12R7P6F1QYKMJV3AB3E5 \n"}
+{"level":"debug","time":"2026-06-16T15:13:37.266+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T15:13:37.280+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T15:13:37.281+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:13:37.281+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:13:37.283+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:13:37.283+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:13:37.283+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:13:39.428+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:13:39.430+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T15:13:39.430+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T15:13:39.430+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T15:13:40.164+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T15:13:40.164+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T15:13:40.165+0530","caller":"models/HypertestYamlConfig.go:777","msg":"Mode:    \u001b[36mmatrix\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:13:40.165+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:13:40.165+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:13:40.165+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:13:40.166+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:13:40.166+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T15:13:40.166+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:13:40.166+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T15:13:40.166+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:13:40.166+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T15:13:44.202+0530","caller":"core/lifecycle.go:536","msg":"Job ID: f6d3586e-bb77-4fe6-bc64-e2ff851cfc74"}
+{"level":"debug","time":"2026-06-16T15:13:44.202+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID f6d3586e-bb77-4fe6-bc64-e2ff851cfc74 from CLI"}
+{"level":"debug","time":"2026-06-16T15:13:44.202+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID f6d3586e-bb77-4fe6-bc64-e2ff851cfc74"}
+{"level":"debug","time":"2026-06-16T15:13:44.202+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T15:13:44.203+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T15:13:44.203+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T15:13:44.203+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:13:44.314+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T15:13:44.314+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-f6d3586e-bb77-4fe6-bc64-e2ff851cfc74.zip\n"}
+{"level":"debug","time":"2026-06-16T15:13:44.316+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-f6d3586e-bb77-4fe6-bc64-e2ff851cfc74.zip"}
+{"level":"debug","time":"2026-06-16T15:13:44.490+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T15:13:45.403+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T15:14:02.540+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                \nTotal time taken to upload(min) :0.3001\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:14:02.541+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 18.05432275s"}
+{"level":"debug","time":"2026-06-16T15:14:04.419+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.5242\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 17.4232\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.6583\nTotal time taken to upload(min) :0.3334\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:14:04.419+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-f6d3586e-bb77-4fe6-bc64-e2ff851cfc74.zip upload completed in 20.10365875s"}
+{"level":"debug","time":"2026-06-16T15:14:04.419+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:14:04.419+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:14:04.421+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:14:04.425+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.20 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:14:06.492+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0168\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:14:06.492+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.071500334s"}
+{"level":"debug","time":"2026-06-16T15:14:06.495+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-f6d3586e-bb77-4fe6-bc64-e2ff851cfc74.zip\n"}
+{"level":"debug","time":"2026-06-16T15:14:06.501+0530","caller":"storage/azure.go:60","msg":"Payload size: 836 B, source path mask-f6d3586e-bb77-4fe6-bc64-e2ff851cfc74.yaml"}
+{"level":"debug","time":"2026-06-16T15:14:08.558+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0033\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:14:08.558+0530","caller":"storage/azure.go:123","msg":"File: mask-f6d3586e-bb77-4fe6-bc64-e2ff851cfc74.yaml upload completed in 2.060523291s"}
+{"level":"debug","time":"2026-06-16T15:14:09.662+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T15:14:09.663+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T15:14:09.663+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2026-06-16T15:14:09.663+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-16T15:14:09.663+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T15:14:09.663+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=f6d3586e-bb77-4fe6-bc64-e2ff851cfc74\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T15:14:09.664+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T15:14:09.664+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T15:14:09.664+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T15:14:09.664+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T15:22:51.808+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T15:22:55.532+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T15:22:55.532+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7XHWCVRPFV61QHCXHH640G \n"}
+{"level":"debug","time":"2026-06-16T15:23:02.219+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T15:23:02.228+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T15:23:02.229+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:23:02.230+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:23:02.231+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:23:02.231+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:23:02.231+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:23:04.258+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:23:04.260+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T15:23:04.260+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T15:23:04.260+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T15:23:05.084+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T15:23:05.084+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T15:23:05.085+0530","caller":"models/HypertestYamlConfig.go:777","msg":"Mode:    \u001b[36mmatrix\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:23:05.085+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:23:05.085+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:23:05.085+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:23:05.086+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:23:05.086+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T15:23:05.086+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:23:05.086+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T15:23:05.086+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:23:05.087+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T15:23:08.932+0530","caller":"core/lifecycle.go:536","msg":"Job ID: 3267d305-612e-4d51-90ef-df65fa38eda9"}
+{"level":"debug","time":"2026-06-16T15:23:08.932+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID 3267d305-612e-4d51-90ef-df65fa38eda9 from CLI"}
+{"level":"debug","time":"2026-06-16T15:23:08.932+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID 3267d305-612e-4d51-90ef-df65fa38eda9"}
+{"level":"debug","time":"2026-06-16T15:23:08.932+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T15:23:08.933+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T15:23:08.933+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T15:23:08.933+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:23:09.044+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T15:23:09.044+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-3267d305-612e-4d51-90ef-df65fa38eda9.zip\n"}
+{"level":"debug","time":"2026-06-16T15:23:09.045+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-3267d305-612e-4d51-90ef-df65fa38eda9.zip"}
+{"level":"debug","time":"2026-06-16T15:23:09.213+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T15:23:10.133+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T15:23:11.250+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:23:11.250+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 2.040391833s"}
+{"level":"debug","time":"2026-06-16T15:23:13.134+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 6.0241\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 12.5844\nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:23:13.135+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-3267d305-612e-4d51-90ef-df65fa38eda9.zip upload completed in 4.090017416s"}
+{"level":"debug","time":"2026-06-16T15:23:13.135+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:23:13.135+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:23:13.136+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:23:13.140+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.16 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:23:15.190+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0166\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:23:15.190+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.054116166s"}
+{"level":"debug","time":"2026-06-16T15:23:15.193+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-3267d305-612e-4d51-90ef-df65fa38eda9.zip\n"}
+{"level":"debug","time":"2026-06-16T15:23:15.200+0530","caller":"storage/azure.go:60","msg":"Payload size: 798 B, source path mask-3267d305-612e-4d51-90ef-df65fa38eda9.yaml"}
+{"level":"debug","time":"2026-06-16T15:23:17.246+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0032\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:23:17.246+0530","caller":"storage/azure.go:123","msg":"File: mask-3267d305-612e-4d51-90ef-df65fa38eda9.yaml upload completed in 2.051335041s"}
+{"level":"debug","time":"2026-06-16T15:23:18.599+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T15:23:18.599+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T15:23:18.599+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2026-06-16T15:23:18.599+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-16T15:23:18.599+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T15:23:18.599+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=3267d305-612e-4d51-90ef-df65fa38eda9\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T15:23:18.601+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T15:23:18.601+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T15:23:18.601+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T15:23:18.601+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T15:55:52.154+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T15:55:53.249+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T15:55:53.249+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7ZECKZ7YW125M3D7S2EB6E \n"}
+{"level":"debug","time":"2026-06-16T15:56:00.123+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T15:56:00.134+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T15:56:00.134+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:56:00.134+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T15:56:00.136+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:56:00.136+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:56:00.136+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T15:56:02.464+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:56:02.467+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T15:56:02.467+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T15:56:02.467+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T15:56:03.280+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T15:56:03.280+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T15:56:03.280+0530","caller":"models/HypertestYamlConfig.go:777","msg":"Mode:    \u001b[36mmatrix\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:56:03.281+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:56:03.281+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:56:03.281+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:56:03.281+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:56:03.281+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T15:56:03.281+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T15:56:03.281+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T15:56:03.281+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:56:03.281+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T15:56:06.926+0530","caller":"core/lifecycle.go:536","msg":"Job ID: d6341504-34c3-4fa3-bea5-d184ef07ec41"}
+{"level":"debug","time":"2026-06-16T15:56:06.926+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T15:56:06.926+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T15:56:06.926+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID d6341504-34c3-4fa3-bea5-d184ef07ec41 from CLI"}
+{"level":"debug","time":"2026-06-16T15:56:06.926+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID d6341504-34c3-4fa3-bea5-d184ef07ec41"}
+{"level":"debug","time":"2026-06-16T15:56:06.928+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T15:56:06.928+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T15:56:07.043+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T15:56:07.043+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-d6341504-34c3-4fa3-bea5-d184ef07ec41.zip\n"}
+{"level":"debug","time":"2026-06-16T15:56:07.044+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-d6341504-34c3-4fa3-bea5-d184ef07ec41.zip"}
+{"level":"debug","time":"2026-06-16T15:56:07.245+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T15:56:11.463+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T15:56:13.287+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                \nTotal time taken to upload(min) :0.1\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:56:13.287+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 6.045458917s"}
+{"level":"debug","time":"2026-06-16T15:56:15.169+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.5241\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 18.0866\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                               \nTotal time taken to upload(min) :0.1334\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:56:15.169+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-d6341504-34c3-4fa3-bea5-d184ef07ec41.zip upload completed in 8.125940167s"}
+{"level":"debug","time":"2026-06-16T15:56:15.170+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:56:15.170+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T15:56:15.171+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:56:15.176+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.16 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T15:56:17.223+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0166\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:56:17.223+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.052026667s"}
+{"level":"debug","time":"2026-06-16T15:56:17.225+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-d6341504-34c3-4fa3-bea5-d184ef07ec41.zip\n"}
+{"level":"debug","time":"2026-06-16T15:56:17.229+0530","caller":"storage/azure.go:60","msg":"Payload size: 798 B, source path mask-d6341504-34c3-4fa3-bea5-d184ef07ec41.yaml"}
+{"level":"debug","time":"2026-06-16T15:56:19.274+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0032\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T15:56:19.274+0530","caller":"storage/azure.go:123","msg":"File: mask-d6341504-34c3-4fa3-bea5-d184ef07ec41.yaml upload completed in 2.04802725s"}
+{"level":"debug","time":"2026-06-16T15:56:20.446+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T15:56:20.446+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T15:56:20.446+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2026-06-16T15:56:20.446+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-16T15:56:20.446+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T15:56:20.446+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=d6341504-34c3-4fa3-bea5-d184ef07ec41\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T15:56:20.446+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T15:56:20.446+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T15:56:20.446+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T15:56:20.446+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T16:02:32.046+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T16:02:32.899+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T16:02:32.899+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV7ZTN2GKF570CDSJHQ9YJ13 \n"}
+{"level":"debug","time":"2026-06-16T16:02:36.119+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T16:02:36.134+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T16:02:36.135+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:02:36.135+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:02:36.137+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:02:36.137+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:02:36.137+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:02:38.040+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:02:38.042+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T16:02:38.043+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T16:02:38.043+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T16:02:38.735+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T16:02:38.736+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T16:02:38.736+0530","caller":"models/HypertestYamlConfig.go:777","msg":"Mode:    \u001b[36mmatrix\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:02:38.736+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:02:38.736+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:02:38.736+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:02:38.736+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:02:38.736+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T16:02:38.736+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:02:38.736+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T16:02:38.736+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:02:38.736+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T16:02:42.747+0530","caller":"core/lifecycle.go:536","msg":"Job ID: 2f28f0bc-f586-4673-acbd-cc049bca6184"}
+{"level":"debug","time":"2026-06-16T16:02:42.747+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T16:02:42.748+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T16:02:42.748+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID 2f28f0bc-f586-4673-acbd-cc049bca6184 from CLI"}
+{"level":"debug","time":"2026-06-16T16:02:42.748+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID 2f28f0bc-f586-4673-acbd-cc049bca6184"}
+{"level":"debug","time":"2026-06-16T16:02:42.749+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T16:02:42.750+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:02:42.856+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T16:02:42.857+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-2f28f0bc-f586-4673-acbd-cc049bca6184.zip\n"}
+{"level":"debug","time":"2026-06-16T16:02:42.857+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-2f28f0bc-f586-4673-acbd-cc049bca6184.zip"}
+{"level":"debug","time":"2026-06-16T16:02:43.032+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T16:02:45.051+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T16:02:45.064+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:02:45.064+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 2.036527916s"}
+{"level":"debug","time":"2026-06-16T16:02:46.965+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 3.0126\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 15.5993\nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:02:46.965+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-2f28f0bc-f586-4673-acbd-cc049bca6184.zip upload completed in 4.108542417s"}
+{"level":"debug","time":"2026-06-16T16:02:46.965+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:02:46.965+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:02:46.966+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:02:46.968+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.20 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:02:49.014+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0168\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:02:49.014+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.04801225s"}
+{"level":"debug","time":"2026-06-16T16:02:49.018+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-2f28f0bc-f586-4673-acbd-cc049bca6184.zip\n"}
+{"level":"debug","time":"2026-06-16T16:02:49.025+0530","caller":"storage/azure.go:60","msg":"Payload size: 836 B, source path mask-2f28f0bc-f586-4673-acbd-cc049bca6184.yaml"}
+{"level":"debug","time":"2026-06-16T16:02:51.073+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0033\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:02:51.073+0530","caller":"storage/azure.go:123","msg":"File: mask-2f28f0bc-f586-4673-acbd-cc049bca6184.yaml upload completed in 2.05299775s"}
+{"level":"debug","time":"2026-06-16T16:02:52.418+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T16:02:52.418+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T16:02:52.418+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"info","time":"2026-06-16T16:02:52.418+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-06-16T16:02:52.418+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T16:02:52.418+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=2f28f0bc-f586-4673-acbd-cc049bca6184\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T16:02:52.418+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T16:02:52.418+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T16:02:52.418+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T16:02:52.418+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T16:16:40.601+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T16:16:41.308+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T16:16:41.308+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV80M57C02ZYDNPXDAQ291K7 \n"}
+{"level":"debug","time":"2026-06-16T16:16:47.871+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T16:16:47.923+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T16:16:47.923+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:16:47.923+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:16:47.924+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:16:47.924+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:16:47.924+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:16:49.919+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:16:49.921+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T16:16:49.921+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T16:16:49.921+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T16:16:50.609+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T16:16:50.609+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T16:16:50.610+0530","caller":"models/HypertestYamlConfig.go:777","msg":"Mode:    \u001b[36mmatrix\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:16:50.610+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:16:50.610+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:16:50.610+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:16:50.610+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:16:50.610+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T16:16:50.610+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:16:50.610+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T16:16:50.610+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:16:50.610+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T16:16:54.181+0530","caller":"core/lifecycle.go:536","msg":"Job ID: ff239ad9-f461-4aea-bcfd-15fdd6a4be0b"}
+{"level":"debug","time":"2026-06-16T16:16:54.182+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T16:16:54.182+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T16:16:54.182+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID ff239ad9-f461-4aea-bcfd-15fdd6a4be0b from CLI"}
+{"level":"debug","time":"2026-06-16T16:16:54.182+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID ff239ad9-f461-4aea-bcfd-15fdd6a4be0b"}
+{"level":"debug","time":"2026-06-16T16:16:54.183+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T16:16:54.183+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:16:54.296+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T16:16:54.296+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-ff239ad9-f461-4aea-bcfd-15fdd6a4be0b.zip\n"}
+{"level":"debug","time":"2026-06-16T16:16:54.297+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-ff239ad9-f461-4aea-bcfd-15fdd6a4be0b.zip"}
+{"level":"debug","time":"2026-06-16T16:16:54.471+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T16:16:59.328+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T16:17:00.509+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\nTotal time taken to upload(min) :0.1\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:17:00.509+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 6.04175675s"}
+{"level":"debug","time":"2026-06-16T16:17:02.396+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 1.5725\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 17.042\nTotal time taken to upload(min) :0.1334\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:17:02.396+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-ff239ad9-f461-4aea-bcfd-15fdd6a4be0b.zip upload completed in 8.09996s"}
+{"level":"debug","time":"2026-06-16T16:17:02.396+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:17:02.396+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:17:02.398+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:17:02.402+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.48 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:17:04.449+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0179\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:17:04.449+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.050933375s"}
+{"level":"debug","time":"2026-06-16T16:17:04.456+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-ff239ad9-f461-4aea-bcfd-15fdd6a4be0b.zip\n"}
+{"level":"debug","time":"2026-06-16T16:17:04.461+0530","caller":"storage/azure.go:60","msg":"Payload size: 1.12 kB, source path mask-ff239ad9-f461-4aea-bcfd-15fdd6a4be0b.yaml"}
+{"level":"debug","time":"2026-06-16T16:17:06.500+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0045\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:17:06.500+0530","caller":"storage/azure.go:123","msg":"File: mask-ff239ad9-f461-4aea-bcfd-15fdd6a4be0b.yaml upload completed in 2.042600083s"}
+{"level":"debug","time":"2026-06-16T16:17:07.876+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T16:17:07.876+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T16:17:07.876+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"info","time":"2026-06-16T16:17:07.876+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-06-16T16:17:07.876+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T16:17:07.876+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=ff239ad9-f461-4aea-bcfd-15fdd6a4be0b\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T16:17:07.876+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T16:17:07.876+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T16:17:07.876+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T16:17:07.876+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T16:19:34.684+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T16:19:35.542+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T16:19:35.542+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV80T0EH5FKQ8VK65AVF5VQ6 \n"}
+{"level":"debug","time":"2026-06-16T16:19:39.062+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T16:19:39.082+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T16:19:39.082+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:19:39.083+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:19:39.084+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:19:39.084+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:19:39.084+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:19:41.032+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:19:41.035+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T16:19:41.035+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T16:19:41.035+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T16:19:41.823+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T16:19:41.823+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T16:19:41.824+0530","caller":"models/HypertestYamlConfig.go:777","msg":"Mode:    \u001b[36mmatrix\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:19:41.824+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:19:41.824+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:19:41.824+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:19:41.824+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:19:41.825+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T16:19:41.825+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:19:41.825+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T16:19:41.825+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:19:41.825+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T16:19:45.433+0530","caller":"core/lifecycle.go:536","msg":"Job ID: 47cc7684-7ddb-42e6-be77-d8fb88ed08f6"}
+{"level":"debug","time":"2026-06-16T16:19:45.433+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID 47cc7684-7ddb-42e6-be77-d8fb88ed08f6 from CLI"}
+{"level":"debug","time":"2026-06-16T16:19:45.433+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID 47cc7684-7ddb-42e6-be77-d8fb88ed08f6"}
+{"level":"debug","time":"2026-06-16T16:19:45.433+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T16:19:45.434+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T16:19:45.435+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T16:19:45.435+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:19:45.542+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T16:19:45.542+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-47cc7684-7ddb-42e6-be77-d8fb88ed08f6.zip\n"}
+{"level":"debug","time":"2026-06-16T16:19:45.543+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-47cc7684-7ddb-42e6-be77-d8fb88ed08f6.zip"}
+{"level":"debug","time":"2026-06-16T16:19:45.709+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.22 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T16:19:46.467+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T16:19:53.745+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0089\nTotal time taken to upload(min) :0.1334\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:19:53.745+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 8.03936s"}
+{"level":"debug","time":"2026-06-16T16:19:55.664+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 12.0577\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 6.5544\nTotal time taken to upload(min) :0.1667\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:19:55.664+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-47cc7684-7ddb-42e6-be77-d8fb88ed08f6.zip upload completed in 10.12175125s"}
+{"level":"debug","time":"2026-06-16T16:19:55.665+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:19:55.665+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:19:55.666+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:19:55.669+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.12 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:19:57.731+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0165\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:19:57.731+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.065240334s"}
+{"level":"debug","time":"2026-06-16T16:19:57.735+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-47cc7684-7ddb-42e6-be77-d8fb88ed08f6.zip\n"}
+{"level":"debug","time":"2026-06-16T16:19:57.739+0530","caller":"storage/azure.go:60","msg":"Payload size: 762 B, source path mask-47cc7684-7ddb-42e6-be77-d8fb88ed08f6.yaml"}
+{"level":"debug","time":"2026-06-16T16:19:59.783+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.003\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:19:59.783+0530","caller":"storage/azure.go:123","msg":"File: mask-47cc7684-7ddb-42e6-be77-d8fb88ed08f6.yaml upload completed in 2.046076583s"}
+{"level":"debug","time":"2026-06-16T16:20:01.149+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T16:20:01.149+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T16:20:01.149+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"info","time":"2026-06-16T16:20:01.149+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-06-16T16:20:01.150+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T16:20:01.150+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=47cc7684-7ddb-42e6-be77-d8fb88ed08f6\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T16:20:01.150+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T16:20:01.150+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T16:20:01.150+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T16:20:01.150+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T16:23:23.964+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T16:23:24.881+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T16:23:24.881+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV81109EEA6XM0MGCWFD911F \n"}
+{"level":"debug","time":"2026-06-16T16:23:44.650+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T16:23:44.661+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T16:23:44.662+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:23:44.663+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:23:44.665+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:23:44.665+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:23:44.665+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:23:46.784+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:23:46.785+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T16:23:46.785+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T16:23:46.785+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T16:23:47.506+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T16:23:47.506+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T16:23:47.507+0530","caller":"models/HypertestYamlConfig.go:777","msg":"Mode:    \u001b[36mmatrix\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:23:47.507+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:23:47.508+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:23:47.508+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:23:47.508+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:23:47.508+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T16:23:47.508+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:23:47.508+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T16:23:47.508+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:23:47.509+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T16:23:51.005+0530","caller":"core/lifecycle.go:536","msg":"Job ID: e34e6ff7-1117-4f24-9f60-3c96c3cd1733"}
+{"level":"debug","time":"2026-06-16T16:23:51.005+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID e34e6ff7-1117-4f24-9f60-3c96c3cd1733 from CLI"}
+{"level":"debug","time":"2026-06-16T16:23:51.006+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID e34e6ff7-1117-4f24-9f60-3c96c3cd1733"}
+{"level":"debug","time":"2026-06-16T16:23:51.005+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T16:23:51.006+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T16:23:51.007+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T16:23:51.007+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:23:51.140+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T16:23:51.140+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e34e6ff7-1117-4f24-9f60-3c96c3cd1733.zip\n"}
+{"level":"debug","time":"2026-06-16T16:23:51.141+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e34e6ff7-1117-4f24-9f60-3c96c3cd1733.zip"}
+{"level":"debug","time":"2026-06-16T16:23:51.310+0530","caller":"storage/azure.go:60","msg":"Payload size: 1.55 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T16:23:59.353+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T16:24:01.341+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0062\nTotal time taken to upload(min) :0.1667\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:24:01.342+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 10.035871541s"}
+{"level":"debug","time":"2026-06-16T16:24:03.258+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 18.6098\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                               \nTotal time taken to upload(min) :0.2001\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:24:03.258+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e34e6ff7-1117-4f24-9f60-3c96c3cd1733.zip upload completed in 12.117207334s"}
+{"level":"debug","time":"2026-06-16T16:24:03.258+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:24:03.258+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:24:03.259+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:24:03.263+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.12 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:24:05.326+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0165\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:24:05.326+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.066737958s"}
+{"level":"debug","time":"2026-06-16T16:24:05.329+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e34e6ff7-1117-4f24-9f60-3c96c3cd1733.zip\n"}
+{"level":"debug","time":"2026-06-16T16:24:05.335+0530","caller":"storage/azure.go:60","msg":"Payload size: 762 B, source path mask-e34e6ff7-1117-4f24-9f60-3c96c3cd1733.yaml"}
+{"level":"debug","time":"2026-06-16T16:24:07.384+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.003\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:24:07.384+0530","caller":"storage/azure.go:123","msg":"File: mask-e34e6ff7-1117-4f24-9f60-3c96c3cd1733.yaml upload completed in 2.052644959s"}
+{"level":"debug","time":"2026-06-16T16:24:08.693+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T16:24:08.694+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T16:24:08.694+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2026-06-16T16:24:08.694+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-16T16:24:08.694+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T16:24:08.694+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=e34e6ff7-1117-4f24-9f60-3c96c3cd1733\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T16:24:08.695+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T16:24:08.695+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T16:24:08.695+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T16:24:08.695+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T16:26:02.472+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T16:26:03.296+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T16:26:03.297+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV815V5GCJSY37NNTKD1MK6K \n"}
+{"level":"debug","time":"2026-06-16T16:26:05.225+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T16:26:05.238+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T16:26:05.239+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:26:05.240+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:26:05.242+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:26:05.242+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:26:05.242+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:26:07.187+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:26:07.189+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T16:26:07.189+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T16:26:07.189+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T16:26:08.007+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T16:26:08.007+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T16:26:08.009+0530","caller":"models/HypertestYamlConfig.go:777","msg":"Mode:    \u001b[36mmatrix\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:26:08.010+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:26:08.010+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:26:08.010+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:26:08.010+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:26:08.010+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T16:26:08.010+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:26:08.010+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T16:26:08.010+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:26:08.010+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T16:26:11.671+0530","caller":"core/lifecycle.go:536","msg":"Job ID: 686aba52-0bee-49d3-b832-322c26dd658b"}
+{"level":"debug","time":"2026-06-16T16:26:11.671+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID 686aba52-0bee-49d3-b832-322c26dd658b from CLI"}
+{"level":"debug","time":"2026-06-16T16:26:11.671+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID 686aba52-0bee-49d3-b832-322c26dd658b"}
+{"level":"debug","time":"2026-06-16T16:26:11.671+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T16:26:11.672+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T16:26:11.675+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T16:26:11.675+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:26:11.778+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T16:26:11.778+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-686aba52-0bee-49d3-b832-322c26dd658b.zip\n"}
+{"level":"debug","time":"2026-06-16T16:26:11.779+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-686aba52-0bee-49d3-b832-322c26dd658b.zip"}
+{"level":"debug","time":"2026-06-16T16:26:11.963+0530","caller":"storage/azure.go:60","msg":"Payload size: 1.55 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T16:26:12.820+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T16:26:22.000+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0062\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                \nTotal time taken to upload(min) :0.1667\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:26:22.001+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 10.041418333s"}
+{"level":"debug","time":"2026-06-16T16:26:23.893+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.6553\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 17.9592\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                               \nTotal time taken to upload(min) :0.2001\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:26:23.893+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-686aba52-0bee-49d3-b832-322c26dd658b.zip upload completed in 12.114046917s"}
+{"level":"debug","time":"2026-06-16T16:26:23.893+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:26:23.893+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:26:23.894+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:26:23.898+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.15 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:26:25.959+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0166\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:26:25.959+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.065183167s"}
+{"level":"debug","time":"2026-06-16T16:26:25.962+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-686aba52-0bee-49d3-b832-322c26dd658b.zip\n"}
+{"level":"debug","time":"2026-06-16T16:26:25.969+0530","caller":"storage/azure.go:60","msg":"Payload size: 792 B, source path mask-686aba52-0bee-49d3-b832-322c26dd658b.yaml"}
+{"level":"debug","time":"2026-06-16T16:26:28.014+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0032\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:26:28.014+0530","caller":"storage/azure.go:123","msg":"File: mask-686aba52-0bee-49d3-b832-322c26dd658b.yaml upload completed in 2.049621s"}
+{"level":"debug","time":"2026-06-16T16:26:29.252+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T16:26:29.252+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T16:26:29.252+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-06-16T16:26:29.252+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T16:26:29.252+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"info","time":"2026-06-16T16:26:29.252+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=686aba52-0bee-49d3-b832-322c26dd658b\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T16:26:29.253+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T16:26:29.253+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T16:26:29.253+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T16:26:29.253+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T16:29:37.625+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T16:29:38.329+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T16:29:38.329+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV81C9EN34QHTHQC197334NH \n"}
+{"level":"debug","time":"2026-06-16T16:29:41.817+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T16:29:41.828+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T16:29:41.829+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:29:41.829+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:29:41.831+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:29:41.831+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:29:41.831+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"error","time":"2026-06-16T16:29:41.832+0530","caller":"core/lifecycle.go:131","msg":"2026-06-16T16:29:32+05:30    error    \u001b[91mERR::PAR::HT_YAML\u001b[0m     Unable to parse hyperExecute.yml  error: yaml: unmarshal errors:\n  line 33: mapping key \"macCommand\" already defined at line 32"}
+{"level":"debug","time":"2026-06-16T16:29:41.832+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T16:29:41.832+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T16:29:41.832+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T16:29:41.832+0530","caller":"cmd/bin.go:400","msg":"Exiting application due to error \u001b[91mERR::PAR::HT_YAML\u001b[0m     Unable to parse hyperExecute.yml  error: yaml: unmarshal errors:\n  line 33: mapping key \"macCommand\" already defined at line 32"}
+{"level":"debug","time":"2026-06-16T16:31:00.263+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T16:31:01.061+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T16:31:01.061+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV81EXZXVDXY36YV2K2T1YJW \n"}
+{"level":"debug","time":"2026-06-16T16:31:13.858+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T16:31:13.875+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T16:31:13.875+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:31:13.875+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:31:13.877+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:31:13.877+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:31:13.877+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:31:15.828+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:31:15.830+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T16:31:15.830+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T16:31:15.830+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T16:31:16.696+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T16:31:16.697+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T16:31:16.697+0530","caller":"models/HypertestYamlConfig.go:773","msg":"Mode:    \u001b[36mhybrid\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:31:16.697+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m Mac - 10  Default - 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:31:16.697+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:31:16.697+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:31:16.697+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:31:16.697+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T16:31:16.697+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:31:16.697+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T16:31:16.697+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:31:16.697+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T16:31:20.322+0530","caller":"core/lifecycle.go:536","msg":"Job ID: e054f3a5-6770-4504-87cb-58c2f94f8b0f"}
+{"level":"debug","time":"2026-06-16T16:31:20.322+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID e054f3a5-6770-4504-87cb-58c2f94f8b0f from CLI"}
+{"level":"debug","time":"2026-06-16T16:31:20.322+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T16:31:20.322+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T16:31:20.322+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID e054f3a5-6770-4504-87cb-58c2f94f8b0f"}
+{"level":"debug","time":"2026-06-16T16:31:20.323+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T16:31:20.324+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:31:20.417+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T16:31:20.417+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e054f3a5-6770-4504-87cb-58c2f94f8b0f.zip\n"}
+{"level":"debug","time":"2026-06-16T16:31:20.418+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e054f3a5-6770-4504-87cb-58c2f94f8b0f.zip"}
+{"level":"debug","time":"2026-06-16T16:31:20.592+0530","caller":"storage/azure.go:60","msg":"Payload size: 1.55 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T16:31:21.664+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T16:31:24.629+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0062\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                              \nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:31:24.629+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 4.039702625s"}
+{"level":"debug","time":"2026-06-16T16:31:26.529+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 1.5717\r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 17.0411\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                 \nTotal time taken to upload(min) :0.1\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:31:26.529+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e054f3a5-6770-4504-87cb-58c2f94f8b0f.zip upload completed in 6.112285167s"}
+{"level":"debug","time":"2026-06-16T16:31:26.530+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:31:26.530+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:31:26.531+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:31:26.534+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.35 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:31:28.582+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0174\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:31:28.582+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.051778083s"}
+{"level":"debug","time":"2026-06-16T16:31:28.584+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-e054f3a5-6770-4504-87cb-58c2f94f8b0f.zip\n"}
+{"level":"debug","time":"2026-06-16T16:31:28.589+0530","caller":"storage/azure.go:60","msg":"Payload size: 807 B, source path mask-e054f3a5-6770-4504-87cb-58c2f94f8b0f.yaml"}
+{"level":"debug","time":"2026-06-16T16:31:44.640+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0032\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total,                                \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, \nTotal time taken to upload(min) :0.2667\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:31:44.641+0530","caller":"storage/azure.go:123","msg":"File: mask-e054f3a5-6770-4504-87cb-58c2f94f8b0f.yaml upload completed in 16.055642625s"}
+{"level":"debug","time":"2026-06-16T16:31:45.873+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T16:31:45.873+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T16:31:45.873+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2026-06-16T16:31:45.873+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-16T16:31:45.873+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T16:31:45.873+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=e054f3a5-6770-4504-87cb-58c2f94f8b0f\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T16:31:45.873+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T16:31:45.873+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T16:31:45.873+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T16:31:45.873+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-16T16:34:45.773+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-16T16:34:46.530+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-16T16:34:46.530+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KV81NT7TVV485QKZ8TXBMXYK \n"}
+{"level":"debug","time":"2026-06-16T16:34:50.512+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-16T16:34:50.524+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-16T16:34:50.525+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:34:50.526+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-16T16:34:50.528+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:34:50.528+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:34:50.528+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-16T16:34:52.473+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:34:52.475+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-16T16:34:52.475+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-16T16:34:52.475+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-16T16:34:53.326+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-16T16:34:53.327+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-16T16:34:53.327+0530","caller":"models/HypertestYamlConfig.go:773","msg":"Mode:    \u001b[36mhybrid\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:34:53.328+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m Mac - 10  Default - 10\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:34:53.328+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:34:53.328+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:34:53.328+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:34:53.329+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-16T16:34:53.329+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-16T16:34:53.329+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-16T16:34:53.329+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:34:53.330+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-16T16:34:56.787+0530","caller":"core/lifecycle.go:536","msg":"Job ID: 74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3"}
+{"level":"debug","time":"2026-06-16T16:34:56.787+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID 74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3 from CLI"}
+{"level":"debug","time":"2026-06-16T16:34:56.787+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID 74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3"}
+{"level":"debug","time":"2026-06-16T16:34:56.787+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-16T16:34:56.788+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-16T16:34:56.788+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-16T16:34:56.788+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-16T16:34:56.896+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-16T16:34:56.897+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3.zip\n"}
+{"level":"debug","time":"2026-06-16T16:34:56.897+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3.zip"}
+{"level":"debug","time":"2026-06-16T16:34:57.011+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.07 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-16T16:34:57.875+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-16T16:34:59.047+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0083\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:34:59.047+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 2.039254417s"}
+{"level":"debug","time":"2026-06-16T16:35:01.014+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 3.1441\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 15.4668\nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:35:01.014+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3.zip upload completed in 4.117426084s"}
+{"level":"debug","time":"2026-06-16T16:35:01.014+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:35:01.015+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-16T16:35:01.015+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:35:01.017+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.35 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-16T16:35:03.051+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0174\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:35:03.051+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.036274917s"}
+{"level":"debug","time":"2026-06-16T16:35:03.053+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3.zip\n"}
+{"level":"debug","time":"2026-06-16T16:35:03.058+0530","caller":"storage/azure.go:60","msg":"Payload size: 807 B, source path mask-74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3.yaml"}
+{"level":"debug","time":"2026-06-16T16:35:05.102+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0032\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-16T16:35:05.102+0530","caller":"storage/azure.go:123","msg":"File: mask-74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3.yaml upload completed in 2.047800209s"}
+{"level":"debug","time":"2026-06-16T16:35:06.207+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-16T16:35:06.207+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-16T16:35:06.207+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2026-06-16T16:35:06.207+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-16T16:35:06.207+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-16T16:35:06.207+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=74c797a5-d4f8-4ef9-a19b-8917bc3f9cd3\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-16T16:35:06.209+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-16T16:35:06.209+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-16T16:35:06.209+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-16T16:35:06.209+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-06-17T14:24:51.869+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2026-06-17T14:24:52.702+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.343} "}
+{"level":"info","time":"2026-06-17T14:24:52.702+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KVACMFZ971Z5EFRVA2542HCW \n"}
+{"level":"debug","time":"2026-06-17T14:24:56.195+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-06-17T14:24:56.196+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-06-17T14:24:56.196+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperExecute.yml"}
+{"level":"debug","time":"2026-06-17T14:24:56.196+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : hyperExecute.yml"}
+{"level":"debug","time":"2026-06-17T14:24:56.203+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - USERNAME mentioned in yaml"}
+{"level":"debug","time":"2026-06-17T14:24:56.203+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - PASSWORD mentioned in yaml"}
+{"level":"debug","time":"2026-06-17T14:24:56.203+0530","caller":"yamlconfigmanager/setup.go:1916","msg":"Environment variable not set against the variable - matrix.os mentioned in yaml"}
+{"level":"debug","time":"2026-06-17T14:24:58.189+0530","caller":"yamlconfigmanager/setup.go:2153","msg":"Autodetecting test type in files of path : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-17T14:24:58.193+0530","caller":"yamlconfigmanager/setup.go:2195","msg":"File in which test type is detected - /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/package.json"}
+{"level":"debug","time":"2026-06-17T14:24:58.193+0530","caller":"yamlconfigmanager/setup.go:2196","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-06-17T14:24:58.193+0530","caller":"yamlconfigmanager/setup.go:515","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-06-17T14:24:59.018+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-06-17T14:24:59.018+0530","caller":"models/HypertestYamlConfig.go:974","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-06-17T14:24:59.018+0530","caller":"models/HypertestYamlConfig.go:773","msg":"Mode:    \u001b[36mhybrid\u001b[0m"}
+{"level":"info","time":"2026-06-17T14:24:59.018+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Parallelism:    \u001b[36m Mac - 10  Default - 10\u001b[0m"}
+{"level":"info","time":"2026-06-17T14:24:59.018+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Runson:    \u001b[36m${matrix.os}\u001b[0m"}
+{"level":"info","time":"2026-06-17T14:24:59.018+0530","caller":"models/HypertestYamlConfig.go:843","msg":"Concurrency:    \u001b[36m5\u001b[0m"}
+{"level":"info","time":"2026-06-17T14:24:59.018+0530","caller":"models/HypertestYamlConfig.go:907","msg":"Report:    \u001b[36menabled\u001b[0m"}
+{"level":"info","time":"2026-06-17T14:24:59.018+0530","caller":"models/HypertestYamlConfig.go:939","msg":"Cache Directories:"}
+{"level":"info","time":"2026-06-17T14:24:59.018+0530","caller":"models/HypertestYamlConfig.go:941","msg":"    \u001b[36mnode_modules\u001b[0m"}
+{"level":"info","time":"2026-06-17T14:24:59.018+0530","caller":"models/HypertestYamlConfig.go:987","msg":""}
+{"level":"debug","time":"2026-06-17T14:24:59.018+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-06-17T14:24:59.018+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-06-17T14:25:03.102+0530","caller":"core/lifecycle.go:536","msg":"Job ID: c4b94fe0-27b1-443c-ab53-d51944d04d3a"}
+{"level":"debug","time":"2026-06-17T14:25:03.102+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-06-17T14:25:03.103+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-06-17T14:25:03.103+0530","caller":"core/lifecycle.go:539","msg":"User - sharvani_patil, triggered job with ID c4b94fe0-27b1-443c-ab53-d51944d04d3a from CLI"}
+{"level":"debug","time":"2026-06-17T14:25:03.103+0530","caller":"core/lifecycle.go:542","msg":"User has provided playwright as test type for the job with ID c4b94fe0-27b1-443c-ab53-d51944d04d3a"}
+{"level":"debug","time":"2026-06-17T14:25:03.104+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-06-17T14:25:03.105+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation"}
+{"level":"debug","time":"2026-06-17T14:25:03.319+0530","caller":"core/lifecycle.go:693","msg":"Zip file size: 4.65 MB"}
+{"level":"debug","time":"2026-06-17T14:25:03.319+0530","caller":"core/lifecycle.go:703","msg":"Archive location: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-c4b94fe0-27b1-443c-ab53-d51944d04d3a.zip\n"}
+{"level":"debug","time":"2026-06-17T14:25:03.319+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.65 MB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-c4b94fe0-27b1-443c-ab53-d51944d04d3a.zip"}
+{"level":"debug","time":"2026-06-17T14:25:03.392+0530","caller":"storage/azure.go:60","msg":"Payload size: 2.07 kB, source path /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff"}
+{"level":"debug","time":"2026-06-17T14:25:04.229+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-06-17T14:25:05.482+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0083\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-06-17T14:25:05.482+0530","caller":"storage/azure.go:123","msg":"File: /var/folders/7y/d51c278d7pd7tbkdfpdy61cr0000gn/T/git.diff upload completed in 2.090664708s"}
+{"level":"debug","time":"2026-06-17T14:25:07.469+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 3.0129\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 15.6002\nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-06-17T14:25:07.469+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-c4b94fe0-27b1-443c-ab53-d51944d04d3a.zip upload completed in 4.150199208s"}
+{"level":"debug","time":"2026-06-17T14:25:07.470+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-17T14:25:07.470+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-06-17T14:25:07.474+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-17T14:25:07.475+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.35 kB, source path /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-06-17T14:25:09.522+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0174\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-17T14:25:09.522+0530","caller":"storage/azure.go:123","msg":"File: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/.updatedhyperexecute.yaml upload completed in 2.048144333s"}
+{"level":"debug","time":"2026-06-17T14:25:09.525+0530","caller":"core/lifecycle.go:730","msg":"Successfully deleted code archive: /Users/SPatil/Documents/hyperexecute/verso-playwright-mobile-automation/hyperexecute-code-c4b94fe0-27b1-443c-ab53-d51944d04d3a.zip\n"}
+{"level":"debug","time":"2026-06-17T14:25:09.532+0530","caller":"storage/azure.go:60","msg":"Payload size: 807 B, source path mask-c4b94fe0-27b1-443c-ab53-d51944d04d3a.yaml"}
+{"level":"debug","time":"2026-06-17T14:25:11.580+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0032\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-06-17T14:25:11.580+0530","caller":"storage/azure.go:123","msg":"File: mask-c4b94fe0-27b1-443c-ab53-d51944d04d3a.yaml upload completed in 2.053182583s"}
+{"level":"debug","time":"2026-06-17T14:25:12.841+0530","caller":"core/lifecycle.go:851","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2026-06-17T14:25:12.841+0530","caller":"core/lifecycle.go:933","msg":"Context canceled"}
+{"level":"info","time":"2026-06-17T14:25:12.841+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2026-06-17T14:25:12.841+0530","caller":"core/lifecycle.go:936","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2026-06-17T14:25:12.841+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-06-17T14:25:12.842+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=c4b94fe0-27b1-443c-ab53-d51944d04d3a\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-06-17T14:25:12.842+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-06-17T14:25:12.842+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-06-17T14:25:12.842+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-06-17T14:25:12.842+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}

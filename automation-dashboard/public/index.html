@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Automation Dashboard</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Local Playwright Control</p>
+          <h1>Gallery Normal Scroll Dashboard</h1>
+        </div>
+        <div class="run-pill" id="runStatus">Idle</div>
+      </header>
+
+      <section class="selection-grid">
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Brand</h2>
+            <span>Select one</span>
+          </div>
+          <div class="button-grid" id="brandButtons"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Market</h2>
+            <span>US, UK, or IN</span>
+          </div>
+          <div class="button-grid compact" id="marketButtons"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Environment</h2>
+            <span>Production or Staging</span>
+          </div>
+          <div class="button-grid compact two-option" id="environmentButtons"></div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <div class="summary">
+          <div>
+            <p class="eyebrow">Selected Run</p>
+            <h2 id="selectionTitle">Choose a brand, market, and environment</h2>
+          </div>
+          <button id="saveConfigButton" class="secondary-button">Save Config</button>
+        </div>
+
+        <details class="dropdown-panel" open>
+          <summary>
+            <span>Existing URLs</span>
+            <strong id="urlCount">0 selected</strong>
+          </summary>
+          <div class="dropdown-content">
+            <div id="urlList" class="list"></div>
+            <form id="urlForm" class="add-row">
+              <input id="newUrlName" placeholder="URL name" />
+              <input id="newUrlValue" placeholder="https://www.vogue.com/slideshow/example" />
+              <button type="submit">Add Line</button>
+            </form>
+          </div>
+        </details>
+
+        <details class="dropdown-panel" open>
+          <summary>
+            <span>Existing Device Lists</span>
+            <strong id="deviceCount">0 selected</strong>
+          </summary>
+          <div class="dropdown-content two-column">
+            <div>
+              <h3>Current Devices Under Test</h3>
+              <div id="selectedDevices" class="list dense"></div>
+            </div>
+            <div>
+              <div class="device-search">
+                <h3>Available Playwright Devices</h3>
+                <input id="deviceSearch" placeholder="Search device" />
+              </div>
+              <div id="availableDevices" class="list dense scroll-list"></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="dropdown-panel" open>
+          <summary>
+            <span>Run Settings</span>
+            <strong>Local or CI</strong>
+          </summary>
+          <div class="dropdown-content settings-grid">
+            <label>
+              Workers
+              <input id="workers" type="number" min="1" max="20" value="2" />
+            </label>
+            <label class="checkbox-line">
+              <input id="slackEnabled" type="checkbox" />
+              Send Slack result after local run
+            </label>
+            <div class="run-actions">
+              <button id="runButton" class="primary-button run-button">
+                <span id="runButtonIcon" class="run-button-icon" aria-hidden="true"></span>
+                <span id="runButtonText">Run Locally</span>
+              </button>
+              <button id="ciRunButton" class="secondary-button run-button">
+                <span id="ciRunButtonIcon" class="run-button-icon" aria-hidden="true"></span>
+                <span id="ciRunButtonText">Run in CI</span>
+              </button>
+            </div>
+          </div>
+        </details>
+
+        <section class="console-panel">
+          <div class="panel-head">
+            <h2>Run Output</h2>
+            <div class="report-actions">
+              <a id="reportLink" class="secondary-link" href="/playwright-report/index.html" target="_blank" rel="noreferrer">View Report</a>
+              <button id="refreshRunButton" class="icon-button" title="Refresh run output">Refresh</button>
+            </div>
+          </div>
+          <pre id="runOutput">No run started.</pre>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "brand": "Wired",
+  "market": "US",
+  "savedAt": "2026-06-03T11:33:14.807Z",
+  "brands": [
+    {
+      "name": "Wired US",
+      "region": "US",
+      "origin": "https://www.wired.com",
+      "requiresLogin": true,
+      "urls": [
+        {
+          "name": "The Big Interview Podcast Matt Garman CEO AWS",
+          "path": "/story/the-big-interview-podcast-matt-garman-ceo-aws/"
+        }
+      ]
+    }
+  ],
+  "devices": [
+    {
+      "deviceName": "Pixel 7",
+      "projectName": "Mobile Chrome - Pixel 7"
+    }
+  ],
+  "workers": 2,
+  "slack": {
+    "enabled": true
+  }
+}
