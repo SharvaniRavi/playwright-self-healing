@@ -15,7 +15,7 @@ export class VogueHomePage {
     this.primaryMenuItems = page.locator('.OneNavRowContent-iBmA-dB.cuOviT>* .StyledClickable-ktPdBs.jEHQkx');
 
     // Identity / sign-in
-    this.identityDropdown = page.locator('[data-testid="identityDropdown-break"]');
+    this.identityDropdown = page.locator('[data-testid="identityDropdown"]');
     this.signInLink = page.locator(
       '.IdentityDropdownContentWrapper-iljUiE.itbWJG .IdentityContent-leIMEE.UpTzm .TextClickableLabel-cIyeko.layvJx'
     );
